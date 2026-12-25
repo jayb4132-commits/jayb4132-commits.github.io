@@ -32,3 +32,36 @@ p { margin: 0 0 1.2em; }
 .map { width: 100%; height: 420px; background: #f2f4f2; border: 1px solid var(--line); }
 .map-error { padding: 24px; color: var(--muted); }
 @media (max-width: 640px) { .header-inner { padding: 19px 22px; display: block; } nav { margin-top: 14px; gap: 6px 16px; } main { padding: 42px 22px 72px; } h1 { margin-bottom: 32px; } .map { height: 320px; } }
+.map-cluster { display: grid; place-items: center; border-radius: 50%; background: #743b36; color: #fff; font: 600 12px/1 system-ui, sans-serif; box-shadow: 0 0 0 3px rgba(116, 59, 54, .2); }
+.place-link { border: 0; padding: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; text-align: left; cursor: pointer; }
+details { border-bottom: 1px solid var(--line); padding: 10px 0; }
+summary { cursor: pointer; }
+details ul { margin: 8px 0 4px; }
+.watch-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.watch-grid li > a:first-child { display: block; font-size: 1.12rem; }
+.watch-photo {
+  display: grid;
+  place-items: center;
+  height: 218px;
+  background: #f7f7f5;
+  margin-bottom: 14px;
+}
+.watch-photo img { width: 100%; height: 184px; object-fit: contain; mix-blend-mode: multiply; }
+.watch-photo img[src$="batman.png"] { height: 218px; }
+.watch-grid p { margin: 6px 0; }
+@media (max-width: 760px) {
+  .watch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
+  .watch-photo { height: 176px; }
+  .watch-photo img { height: 145px; }
+  .watch-photo img[src$="batman.png"] { height: 176px; }
+  .watch-grid li > a:first-child { font-size: 1rem; }
+}

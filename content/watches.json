@@ -1,21 +1,64 @@
 {
-    "title": "Watches",
-    "sections": [
+  "title": "Watches",
+  "sections": [
+    {
+      "title": "Watches I own",
+      "entries": [
         {
-            "title": "My collection",
-            "entries": []
+          "name": "Omega Seamaster Diver 300M",
+          "url": "https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21090422001001",
+          "image": "images/watches/omega.png",
+          "photoSource": "https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21090422001001",
+          "detail": "No Time to Die 007 Edition on a titanium mesh bracelet"
         },
         {
-            "title": "Watches I admire",
-            "entries": []
+          "name": "Seiko SARB033",
+          "url": "https://www.shoppinginjapan.net/seiko-sarb033",
+          "image": "images/watches/seiko.jpg",
+          "photoSource": "https://www.shoppinginjapan.net/seiko-sarb033"
         },
         {
-            "title": "Watchmakers and models",
-            "entries": []
+          "name": "Casio A1000",
+          "url": "https://www.casio.com/europe/watches/casio/product.A1000D-7/",
+          "image": "images/watches/a1000.jpg",
+          "photoSource": "https://www.mastersintime.com/casio-vintage-iconic-retro-stainless-steel-digital-ladies-watch-with-mop-dial-a1000d-7ef.htm",
+          "detail": "Module 3479 on a stainless steel bracelet. A1000D-7 shown."
         },
         {
-            "title": "Observations on watches and design",
-            "entries": []
+          "name": "Casio F-91W",
+          "url": "https://www.casio.com/us/watches/casio/product.F-91W-1/",
+          "image": "images/watches/f91w.jpg",
+          "photoSource": "https://watchesandcrystals.com/collections/in-stock/products/casio-watch-classic-digital-black-f-91w-1dg"
         }
-    ]
+      ]
+    },
+    {
+      "title": "Watches on my shortlist",
+      "entries": [
+        {
+          "name": "Rolex GMT-Master II “Batman”",
+          "url": "https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003",
+          "image": "images/watches/batman.png",
+          "photoSource": "https://www.mayors.com/Rolex/GMT%2BMaster-II-M126710BLNR%2B0003/p/17305137",
+          "detail": "Oyster bracelet"
+        },
+        {
+          "name": "Jaeger-LeCoultre Polaris Geographic",
+          "url": "https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640",
+          "image": "images/watches/polaris.png",
+          "photoSource": "https://www.cjcharles.com/products/polaris-geographic-q9078640",
+          "detail": "I’m torn between the older blue dial and the newer gray dial shown here.",
+          "otherUrl": "https://professionalwatches.com/introducing-the-polaris-geographic-wt/",
+          "otherLabel": "Compare the blue dial"
+        },
+        {
+          "name": "Zenith El Primero Chronograph",
+          "url": "https://www.zenith-watches.com/en_us/products/chronomaster-original",
+          "image": "images/watches/zenith.jpg",
+          "photoSource": "https://www.uhrinstinkt.de/products/zenith-chronomaster-original-03-3200-3600-69-m3200",
+          "detail": "Chronomaster Original shown."
+        }
+      ]
+    }
+  ]
 }

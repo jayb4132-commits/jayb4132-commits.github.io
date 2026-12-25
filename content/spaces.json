@@ -1,10 +1,47 @@
 {
-    "title": "Spaces",
-    "sections": [
+  "title": "Spaces",
+  "sections": [
+    {
+      "title": "Spaces I love",
+      "groupBy": "city",
+      "entries": [
         {
-            "title": "Spaces by city",
-            "groupBy": "city",
-            "entries": []
+          "city": "Houston",
+          "name": "Lupe Tortilla"
+        },
+        {
+          "city": "Houston",
+          "name": "Central Market, River Oaks"
+        },
+        {
+          "city": "Austin",
+          "name": "Matt’s El Rancho"
+        },
+        {
+          "city": "New York City",
+          "name": "Cecchi’s"
+        },
+        {
+          "city": "New York City",
+          "name": "Le Buddy"
+        },
+        {
+          "city": "New York City",
+          "name": "Lure Fishbar"
+        },
+        {
+          "city": "New York City",
+          "name": "Grand Central Terminal"
+        },
+        {
+          "city": "Mill Valley",
+          "name": "Mill Valley Public Library"
+        },
+        {
+          "city": "San Francisco",
+          "name": "The Page"
         }
-    ]
+      ]
+    }
+  ]
 }

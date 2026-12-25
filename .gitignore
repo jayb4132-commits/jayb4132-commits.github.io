@@ -1,0 +1,6 @@
+/context/
+/content/*.md
+.DS_Store
+.env*
+*.pem
+*.key
