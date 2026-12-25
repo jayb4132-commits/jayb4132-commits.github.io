@@ -1,0 +1,19 @@
+{
+    "title": "Travel",
+    "destinations": [],
+    "sections": [
+        {
+            "title": "Favorite destinations",
+            "entries": []
+        },
+        {
+            "title": "Recommendations by location",
+            "groupBy": "city",
+            "entries": []
+        },
+        {
+            "title": "Memorable experiences and places",
+            "entries": []
+        }
+    ]
+}
