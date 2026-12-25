@@ -106,3 +106,9 @@ details ul { margin: 8px 0 4px; }
 @media (max-width: 700px) {
   .watch-grid:has(> li:nth-child(3):last-child) { grid-template-columns: 1fr; }
 }
+
+.watch-note { color: var(--muted); line-height: 1.5; }
+.watch-spec { color: var(--muted); font: 13px/1.45 system-ui, sans-serif; }
+@media (max-width: 560px) {
+  .watch-grid { grid-template-columns: 1fr; }
+}

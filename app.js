@@ -18,7 +18,8 @@ function watchGrid(items) {
     frame.append(photo);
     link.append(frame, el("span", item.name));
     li.append(link);
-    if (item.detail) li.append(el("p", item.detail, "meta"));
+    if (item.note) li.append(el("p", item.note, "watch-note"));
+    if (item.detail) li.append(el("p", item.detail, item.note ? "watch-spec" : "meta"));
     if (item.otherUrl) li.append(safeLink(item.otherLabel, item.otherUrl));
     list.append(li);
   }
