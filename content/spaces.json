@@ -7,41 +7,78 @@
       "entries": [
         {
           "city": "Houston",
-          "name": "Lupe Tortilla"
+          "name": "Lupe Tortilla",
+          "image": "images/spaces/lupe-tortilla.jpg",
+          "alt": "Sunlight through the trees on Lupe Tortilla’s stone entrance",
+          "photoSource": "https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html",
+          "credit": "Tripadvisor"
         },
         {
           "city": "Houston",
-          "name": "Central Market, River Oaks"
+          "name": "Central Market, River Oaks",
+          "image": "images/spaces/central-market.jpg",
+          "alt": "Rows of green produce under the market lights",
+          "photoSource": "https://www.houstonchronicle.com/business/retail/article/H-E-B-trying-new-tricks-on-Houston-11171513.php",
+          "credit": "Houston Chronicle"
         },
         {
           "city": "Austin",
-          "name": "Matt’s El Rancho"
+          "name": "Matt’s El Rancho",
+          "image": "images/spaces/matts-el-rancho.jpg",
+          "alt": "Sunlight through the trees over the courtyard fountain at Matt’s El Rancho",
+          "photoSource": "https://maps.apple.com/place?place-id=I47AFBCD8424FAAAE",
+          "credit": "Apple Maps"
         },
         {
           "city": "New York City",
-          "name": "Cecchi’s"
+          "name": "Cecchi’s",
+          "image": "images/spaces/cecchis.jpg",
+          "alt": "Diners beneath the warmly lit mural at Cecchi’s",
+          "photoSource": "https://www.boxerbrand.com/blog/famous-maitre-d-opens-nyc-hot-spot/",
+          "credit": "Boxerbrand"
         },
         {
           "city": "New York City",
-          "name": "Le Buddy"
+          "name": "BUDDY BUDDY",
+          "image": "images/spaces/buddy-buddy.jpg",
+          "alt": "Flowers on the central table in the light-filled Bowery coffee bar",
+          "photoSource": "https://us.buddybuddy.co/pages/new-york",
+          "credit": "BUDDY BUDDY"
         },
         {
           "city": "New York City",
-          "name": "Lure Fishbar"
+          "name": "Lure Fishbar",
+          "image": "images/spaces/lure-fishbar.jpg",
+          "alt": "A busy evening in the wood-paneled dining room",
+          "photoSource": "https://www.postcard.inc/places/lure-fishbar-new-york-2",
+          "credit": "Postcard"
         },
         {
           "city": "New York City",
-          "name": "Grand Central Terminal"
+          "name": "Grand Central Terminal",
+          "image": "images/spaces/grand-central.jpg",
+          "alt": "Travelers crossing the Main Concourse beneath the arched windows",
+          "photoSource": "https://unsplash.com/photos/grand-central-terminals-expansive-interior-is-bustling-with-people-qfom_leIapg",
+          "credit": "Unsplash"
         },
         {
           "city": "Mill Valley",
-          "name": "Mill Valley Public Library"
+          "name": "Mill Valley Public Library",
+          "image": "images/spaces/mill-valley-library.jpg",
+          "alt": "Reading chairs beside a lit fireplace and tall windows overlooking the trees",
+          "photoSource": "https://friendsmvl.org/pages/about",
+          "credit": "Friends of the Mill Valley Library"
         },
         {
           "city": "San Francisco",
-          "name": "The Page"
+          "name": "The Page",
+          "image": "images/spaces/the-page.jpg",
+          "alt": "A pool table illuminated in the dark bar at The Page",
+          "photoSource": "https://www.sfgate.com/places/article/the-page-SF-dive-bar-hosts-80-year-olds-wednesday-15056764.php",
+          "credit": "SFGATE"
         }
-      ]
+      ],
+      "layout": "places"
     }
   ]
 }

@@ -24,7 +24,56 @@ function watchGrid(items) {
   }
   return list;
 }
-function renderSections(sections) { (sections || []).forEach(s => { const items = Array.isArray(s.entries) ? s.entries : []; if (!items.length) return; const section = el("section", "", "section"); section.append(el("h2", s.title)); if (items.every(item => item.image)) { section.append(watchGrid(items)); } else if (s.groupBy === "city") { const groups = new Map(); items.forEach(item => { const city = item.city || "Other"; if (!groups.has(city)) groups.set(city, []); groups.get(city).push(item); }); groups.forEach((group, city) => { section.append(el("h3", city), entriesList(group, true)); }); } else { section.append(entriesList(items)); } main.append(section); }); }
+function placesGallery(items) {
+  const gallery = el("div", "", "places");
+  const preview = el("dialog", "", "photo-preview");
+  preview.setAttribute("aria-label", "Place photo");
+  const close = el("button", "Close");
+  close.addEventListener("click", () => preview.close());
+  preview.addEventListener("click", e => { if (e.target === preview) preview.close(); });
+  const full = el("img");
+  const caption = el("div", "", "photo-caption");
+  preview.append(close, full, caption);
+  gallery.append(preview);
+
+  const groups = new Map();
+  for (const item of items) {
+    if (!groups.has(item.city)) groups.set(item.city, []);
+    groups.get(item.city).push(item);
+  }
+  for (const [city, places] of groups) {
+    const group = el("section", "", "place-city");
+    group.append(el("h3", city));
+    if (places.length > 1 || city === "Austin") group.classList.add("wide");
+    for (const item of places) {
+      const figure = el("figure");
+      if (item.image) {
+        const button = el("button", "", "place-photo");
+        button.setAttribute("aria-label", "Enlarge photo of " + item.name);
+        const img = el("img");
+        img.alt = item.alt;
+        img.src = item.image;
+        img.loading = "lazy";
+        button.append(img);
+        button.addEventListener("click", () => {
+          full.src = img.src;
+          full.alt = img.alt;
+          caption.replaceChildren(el("span", item.name + ", " + city), safeLink(item.credit, item.photoSource));
+          preview.showModal();
+        });
+        figure.append(button);
+      }
+      const label = el("figcaption", "", "photo-caption");
+      label.append(el("span", item.name));
+      if (item.credit) label.append(safeLink(item.credit, item.photoSource));
+      figure.append(label);
+      group.append(figure);
+    }
+    gallery.append(group);
+  }
+  return gallery;
+}
+function renderSections(sections) { (sections || []).forEach(s => { const items = Array.isArray(s.entries) ? s.entries : []; if (!items.length) return; const section = el("section", "", "section"); section.append(el("h2", s.title)); if (s.layout === "places") { section.append(placesGallery(items)); } else if (items.every(item => item.image)) { section.append(watchGrid(items)); } else if (s.groupBy === "city") { const groups = new Map(); items.forEach(item => { const city = item.city || "Other"; if (!groups.has(city)) groups.set(city, []); groups.get(city).push(item); }); groups.forEach((group, city) => { section.append(el("h3", city), entriesList(group, true)); }); } else { section.append(entriesList(items)); } main.append(section); }); }
 function renderHome(data) { if (data.intro) main.append(el("p", data.intro, "intro")); (data.links || []).forEach(link => { const p = el("p"); p.append(safeLink(link.label, link.url)); main.append(p); }); const list = el("ul", "", "page-links"); pages.slice(1).forEach(page => { const li = el("li"); const label = page === "spaces" ? "Spaces" : page[0].toUpperCase() + page.slice(1); const a = el("a", label); a.href = "#" + page; li.append(a); list.append(li); }); main.append(list); }
 function countUnique(rows, key) { return new Set(rows.map(row => typeof row[key] === "string" ? row[key].trim().toLocaleLowerCase() : "").filter(Boolean)).size; }
 function validPoint(row) { return typeof row.lat === "number" && typeof row.lng === "number" && Number.isFinite(row.lat) && Number.isFinite(row.lng) && Math.abs(row.lat) <= 90 && Math.abs(row.lng) <= 180; }
