@@ -32,9 +32,9 @@
 
   Most things in life are a power law.
 
-- **Stoicism and Buddhism**
+- **Detachment**
 
-  I’ve been reading about Stoicism and Buddhism. I’m especially interested in how each approaches detachment.
+  I’ve been reading about Stoicism and Buddhism and how each covers detachment. In general, I think the key to happiness is being guarded and intentional about your desires, and I’m constantly re-evaluating mine.
 
 - **Manifestation**
 
