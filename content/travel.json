@@ -1,19 +1,881 @@
 {
-    "title": "Travel",
-    "destinations": [],
-    "sections": [
-        {
-            "title": "Favorite destinations",
-            "entries": []
-        },
-        {
-            "title": "Recommendations by location",
-            "groupBy": "city",
-            "entries": []
-        },
-        {
-            "title": "Memorable experiences and places",
-            "entries": []
-        }
-    ]
+  "title": "Travel",
+  "destinations": [
+    {
+      "name": "San Francisco, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 37.78794,
+      "lng": -122.40752
+    },
+    {
+      "name": "Los Angeles, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 34.05369,
+      "lng": -118.24277
+    },
+    {
+      "name": "San Diego, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 32.71571,
+      "lng": -117.16383
+    },
+    {
+      "name": "Napa Valley, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 38.46168,
+      "lng": -122.3142
+    },
+    {
+      "name": "Big Sur, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 36.1437,
+      "lng": -121.56459
+    },
+    {
+      "name": "Carmel-by-the-Sea, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 36.55527,
+      "lng": -121.92328
+    },
+    {
+      "name": "Sonoma, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 38.292,
+      "lng": -122.45786
+    },
+    {
+      "name": "Monterey, California",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 36.60026,
+      "lng": -121.89464
+    },
+    {
+      "name": "Lake Tahoe, California/Nevada",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 39.08854,
+      "lng": -120.05035
+    },
+    {
+      "name": "Salt Lake City, Utah",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 40.75962,
+      "lng": -111.8868
+    },
+    {
+      "name": "Aspen, Colorado",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 39.19111,
+      "lng": -106.82356
+    },
+    {
+      "name": "Yellowstone National Park, Wyoming/Montana/Idaho",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 44.61479,
+      "lng": -110.50109
+    },
+    {
+      "name": "Las Vegas, Nevada",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 36.16743,
+      "lng": -115.14841
+    },
+    {
+      "name": "Phoenix, Arizona",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 33.44844,
+      "lng": -112.07414
+    },
+    {
+      "name": "Santa Fe, New Mexico",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 35.68743,
+      "lng": -105.93852
+    },
+    {
+      "name": "Park City, Utah",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 40.64609,
+      "lng": -111.498
+    },
+    {
+      "name": "Denver, Colorado",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 39.73924,
+      "lng": -104.98486
+    },
+    {
+      "name": "Vail, Colorado",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 39.6438,
+      "lng": -106.38882
+    },
+    {
+      "name": "Jackson Hole, Wyoming",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 43.582767,
+      "lng": -110.821999
+    },
+    {
+      "name": "Seattle, Washington",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 47.60383,
+      "lng": -122.33006
+    },
+    {
+      "name": "Honolulu, Hawaii",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 21.30455,
+      "lng": -157.85568
+    },
+    {
+      "name": "Maui, Hawaii",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 20.80296,
+      "lng": -156.31068
+    },
+    {
+      "name": "Kauai, Hawaii",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 22.05038,
+      "lng": -159.55886
+    },
+    {
+      "name": "Big Island, Hawaii",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 19.58955,
+      "lng": -155.4487
+    },
+    {
+      "name": "Anchorage, Alaska",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 61.21631,
+      "lng": -149.89485
+    },
+    {
+      "name": "Houston, Texas",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 29.75894,
+      "lng": -95.3677
+    },
+    {
+      "name": "Dallas, Texas",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 32.77627,
+      "lng": -96.79686
+    },
+    {
+      "name": "Austin, Texas",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 30.26493,
+      "lng": -97.74741
+    },
+    {
+      "name": "San Antonio, Texas",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 29.4246,
+      "lng": -98.49514
+    },
+    {
+      "name": "New Orleans, Louisiana",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 29.95747,
+      "lng": -90.06295
+    },
+    {
+      "name": "Miami, Florida",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 25.77416,
+      "lng": -80.1936
+    },
+    {
+      "name": "Orlando, Florida",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 28.54212,
+      "lng": -81.37905
+    },
+    {
+      "name": "Charlotte, North Carolina",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 35.22721,
+      "lng": -80.84308
+    },
+    {
+      "name": "Tampa, Florida",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 27.94951,
+      "lng": -82.45771
+    },
+    {
+      "name": "Raleigh, North Carolina",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 35.7804,
+      "lng": -78.6391
+    },
+    {
+      "name": "Fort Lauderdale, Florida",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 26.12231,
+      "lng": -80.14338
+    },
+    {
+      "name": "Charleston, South Carolina",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 32.82101,
+      "lng": -79.95611
+    },
+    {
+      "name": "Atlanta, Georgia",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 33.75447,
+      "lng": -84.38982
+    },
+    {
+      "name": "Athens, Georgia",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 33.95,
+      "lng": -83.383
+    },
+    {
+      "name": "Nashville, Tennessee",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 36.16228,
+      "lng": -86.7743
+    },
+    {
+      "name": "Galveston, Texas",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 29.3057,
+      "lng": -94.79333
+    },
+    {
+      "name": "New York City, New York",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 40.71273,
+      "lng": -74.00602
+    },
+    {
+      "name": "Washington DC",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 38.8951,
+      "lng": -77.03638
+    },
+    {
+      "name": "Baltimore, Maryland",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 39.29088,
+      "lng": -76.61076
+    },
+    {
+      "name": "Newport, Rhode Island",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 41.48998,
+      "lng": -71.31377
+    },
+    {
+      "name": "Nantucket, Massachusetts",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 41.28444,
+      "lng": -70.09842
+    },
+    {
+      "name": "Portland, Maine",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 43.65736,
+      "lng": -70.25866
+    },
+    {
+      "name": "Hamptons, New York",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 40.8843,
+      "lng": -72.5006
+    },
+    {
+      "name": "Boston, Massachusetts",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 42.35883,
+      "lng": -71.05783
+    },
+    {
+      "name": "Philadelphia, Pennsylvania",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 39.95272,
+      "lng": -75.16353
+    },
+    {
+      "name": "Cape Cod, Massachusetts",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 41.79876,
+      "lng": -69.99607
+    },
+    {
+      "name": "Martha's Vineyard, Massachusetts",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 41.39205,
+      "lng": -70.62081
+    },
+    {
+      "name": "New Haven, Connecticut",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 41.30821,
+      "lng": -72.92505
+    },
+    {
+      "name": "Chicago, Illinois",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 41.87556,
+      "lng": -87.62442
+    },
+    {
+      "name": "St. Louis, Missouri",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 38.62541,
+      "lng": -90.19001
+    },
+    {
+      "name": "Shelbyville, Kentucky",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 38.21107,
+      "lng": -85.21729
+    },
+    {
+      "name": "Banff, Alberta",
+      "country": "Canada",
+      "continent": "North America",
+      "lat": 51.17508,
+      "lng": -115.57208
+    },
+    {
+      "name": "Jasper National Park, Alberta",
+      "country": "Canada",
+      "continent": "North America",
+      "lat": 52.8041,
+      "lng": -117.80483
+    },
+    {
+      "name": "Calgary, Alberta",
+      "country": "Canada",
+      "continent": "North America",
+      "lat": 51.04561,
+      "lng": -114.05754
+    },
+    {
+      "name": "Vancouver, British Columbia",
+      "country": "Canada",
+      "continent": "North America",
+      "lat": 49.26087,
+      "lng": -123.11395
+    },
+    {
+      "name": "Toronto, Ontario",
+      "country": "Canada",
+      "continent": "North America",
+      "lat": 43.65348,
+      "lng": -79.38393
+    },
+    {
+      "name": "Mexico City",
+      "country": "Mexico",
+      "continent": "North America",
+      "lat": 19.32077,
+      "lng": -99.15147
+    },
+    {
+      "name": "Santa Teresa",
+      "country": "Costa Rica",
+      "continent": "North America",
+      "lat": 9.64,
+      "lng": -85.168
+    },
+    {
+      "name": "Tamarindo",
+      "country": "Costa Rica",
+      "continent": "North America",
+      "lat": 10.29841,
+      "lng": -85.83995
+    },
+    {
+      "name": "Lima",
+      "country": "Peru",
+      "continent": "South America",
+      "lat": -12.04598,
+      "lng": -77.03059
+    },
+    {
+      "name": "Máncora",
+      "country": "Peru",
+      "continent": "South America",
+      "lat": -4.106,
+      "lng": -81.047
+    },
+    {
+      "name": "Medellín",
+      "country": "Colombia",
+      "continent": "South America",
+      "lat": 6.26973,
+      "lng": -75.60256
+    },
+    {
+      "name": "Cartagena",
+      "country": "Colombia",
+      "continent": "South America",
+      "lat": 10.42656,
+      "lng": -75.54417
+    },
+    {
+      "name": "London",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "lat": 51.50745,
+      "lng": -0.12777
+    },
+    {
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "lat": 55.95335,
+      "lng": -3.18837
+    },
+    {
+      "name": "Glasgow",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "lat": 55.86115,
+      "lng": -4.25017
+    },
+    {
+      "name": "York",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "lat": 53.96566,
+      "lng": -1.07431
+    },
+    {
+      "name": "Cotswolds",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "lat": 51.88686,
+      "lng": -1.76142
+    },
+    {
+      "name": "Isle of Skye",
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "lat": 57.36299,
+      "lng": -6.30232
+    },
+    {
+      "name": "Dublin",
+      "country": "Ireland",
+      "continent": "Europe",
+      "lat": 53.34938,
+      "lng": -6.26056
+    },
+    {
+      "name": "Cliffs of Moher",
+      "country": "Ireland",
+      "continent": "Europe",
+      "lat": 52.95955,
+      "lng": -9.44401
+    },
+    {
+      "name": "Paris",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 48.85889,
+      "lng": 2.32004
+    },
+    {
+      "name": "Versailles",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 48.80354,
+      "lng": 2.12669
+    },
+    {
+      "name": "Nice",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.70094,
+      "lng": 7.26839
+    },
+    {
+      "name": "Cannes",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.55152,
+      "lng": 7.01344
+    },
+    {
+      "name": "Saint-Tropez",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.27272,
+      "lng": 6.64052
+    },
+    {
+      "name": "Antibes",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.58139,
+      "lng": 7.1237
+    },
+    {
+      "name": "Èze",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.72889,
+      "lng": 7.36207
+    },
+    {
+      "name": "Bordeaux",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 44.84123,
+      "lng": -0.58004
+    },
+    {
+      "name": "Marseille",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.2964,
+      "lng": 5.37779
+    },
+    {
+      "name": "Aix-en-Provence",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.52984,
+      "lng": 5.44747
+    },
+    {
+      "name": "Avignon",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 43.94925,
+      "lng": 4.8059
+    },
+    {
+      "name": "Rome",
+      "country": "Italy",
+      "continent": "Europe",
+      "lat": 41.89332,
+      "lng": 12.48293
+    },
+    {
+      "name": "Florence",
+      "country": "Italy",
+      "continent": "Europe",
+      "lat": 43.7698,
+      "lng": 11.25564
+    },
+    {
+      "name": "Barcelona",
+      "country": "Spain",
+      "continent": "Europe",
+      "lat": 41.38258,
+      "lng": 2.17707
+    },
+    {
+      "name": "Ibiza",
+      "country": "Spain",
+      "continent": "Europe",
+      "lat": 38.97439,
+      "lng": 1.41975
+    },
+    {
+      "name": "Lisbon",
+      "country": "Portugal",
+      "continent": "Europe",
+      "lat": 38.70775,
+      "lng": -9.13659
+    },
+    {
+      "name": "Vienna",
+      "country": "Austria",
+      "continent": "Europe",
+      "lat": 48.20835,
+      "lng": 16.3725
+    },
+    {
+      "name": "Kitzbühel",
+      "country": "Austria",
+      "continent": "Europe",
+      "lat": 47.44636,
+      "lng": 12.39115
+    },
+    {
+      "name": "Berlin",
+      "country": "Germany",
+      "continent": "Europe",
+      "lat": 52.51739,
+      "lng": 13.39513
+    },
+    {
+      "name": "Munich",
+      "country": "Germany",
+      "continent": "Europe",
+      "lat": 48.13711,
+      "lng": 11.57538
+    },
+    {
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "continent": "Europe",
+      "lat": 55.68672,
+      "lng": 12.57007
+    },
+    {
+      "name": "Aarhus",
+      "country": "Denmark",
+      "continent": "Europe",
+      "lat": 56.14963,
+      "lng": 10.2134
+    },
+    {
+      "name": "Prague",
+      "country": "Czechia",
+      "continent": "Europe",
+      "lat": 50.08747,
+      "lng": 14.42125
+    },
+    {
+      "name": "Budapest",
+      "country": "Hungary",
+      "continent": "Europe",
+      "lat": 47.48185,
+      "lng": 19.14491
+    },
+    {
+      "name": "Moscow",
+      "country": "Russia",
+      "continent": "Europe",
+      "lat": 55.62558,
+      "lng": 37.60639
+    },
+    {
+      "name": "St. Petersburg",
+      "country": "Russia",
+      "continent": "Europe",
+      "lat": 59.96067,
+      "lng": 30.15866
+    },
+    {
+      "name": "Vatican City",
+      "country": "Vatican City",
+      "continent": "Europe",
+      "lat": 41.90349,
+      "lng": 12.45283
+    },
+    {
+      "name": "Bangkok",
+      "country": "Thailand",
+      "continent": "Asia",
+      "lat": 13.75249,
+      "lng": 100.49351
+    },
+    {
+      "name": "Chiang Mai",
+      "country": "Thailand",
+      "continent": "Asia",
+      "lat": 18.78828,
+      "lng": 98.98588
+    },
+    {
+      "name": "Hong Kong",
+      "country": "Hong Kong",
+      "continent": "Asia",
+      "lat": 22.28,
+      "lng": 114.16
+    },
+    {
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "lat": 24.45384,
+      "lng": 54.3774
+    },
+    {
+      "name": "Mumbai (Bombay)",
+      "country": "India",
+      "continent": "Asia",
+      "lat": 19.076,
+      "lng": 72.8777
+    },
+    {
+      "name": "Pune",
+      "country": "India",
+      "continent": "Asia",
+      "lat": 18.52137,
+      "lng": 73.85451
+    },
+    {
+      "name": "Accra",
+      "country": "Ghana",
+      "continent": "Africa",
+      "lat": 5.55711,
+      "lng": -0.20124
+    },
+    {
+      "name": "Cairo",
+      "country": "Egypt",
+      "continent": "Africa",
+      "lat": 30.04439,
+      "lng": 31.23573
+    },
+    {
+      "name": "Luxor",
+      "country": "Egypt",
+      "continent": "Africa",
+      "lat": 25.7021,
+      "lng": 32.64719
+    },
+    {
+      "name": "Sydney",
+      "country": "Australia",
+      "continent": "Oceania",
+      "lat": -33.86984,
+      "lng": 151.20828
+    },
+    {
+      "name": "Melbourne",
+      "country": "Australia",
+      "continent": "Oceania",
+      "lat": -37.81425,
+      "lng": 144.96317
+    },
+    {
+      "name": "Hobart",
+      "country": "Australia",
+      "continent": "Oceania",
+      "lat": -42.88251,
+      "lng": 147.32812
+    },
+    {
+      "name": "Byron Bay",
+      "country": "Australia",
+      "continent": "Oceania",
+      "lat": -28.64833,
+      "lng": 153.61778
+    },
+    {
+      "name": "Tasmania",
+      "country": "Australia",
+      "continent": "Oceania",
+      "lat": -42.03507,
+      "lng": 146.63669
+    },
+    {
+      "name": "Queenstown",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "lat": -45.03219,
+      "lng": 168.661
+    },
+    {
+      "name": "Auckland",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "lat": -36.85209,
+      "lng": 174.76318
+    },
+    {
+      "name": "Wanaka",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "lat": -44.69417,
+      "lng": 169.13646
+    },
+    {
+      "name": "Te Anau",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "lat": -45.41449,
+      "lng": 167.71749
+    },
+    {
+      "name": "Aoraki / Mount Cook",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "lat": -43.595,
+      "lng": 170.14217
+    },
+    {
+      "name": "Milford Sound",
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "lat": -44.61902,
+      "lng": 167.86876
+    }
+  ],
+  "sections": [
+    {
+      "title": "Favorite destinations",
+      "entries": []
+    },
+    {
+      "title": "Recommendations by location",
+      "groupBy": "city",
+      "entries": []
+    },
+    {
+      "title": "Memorable experiences and places",
+      "entries": []
+    }
+  ]
 }
