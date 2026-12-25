@@ -53,6 +53,7 @@
 - Italy
 - Mexico
 - New Zealand
+- Norway
 - Peru
 - Portugal
 - Puerto Rico
@@ -61,7 +62,7 @@
 - St. Barts
 - Thailand
 - Turks and Caicos
-- US Virgin Islands
 - United Arab Emirates
 - United Kingdom
+- US Virgin Islands
 - Vatican City

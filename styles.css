@@ -5,7 +5,6 @@
   font-weight: 100 900;
   font-display: swap;
 }
-.leaflet-container, .leaflet-container .leaflet-control { font-family: var(--font); }
 :root { --font: Inter, system-ui, sans-serif; color-scheme: light; --ink: #293237; --muted: #5b666a; --line: #e5e8e7; --accent: #536b72; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -37,14 +36,16 @@ p { margin: 0 0 1.2em; }
 .stats { display: flex; flex-wrap: wrap; gap: 24px 48px; margin: 0 0 24px; }
 .stat strong { display: block; font-size: 1.5rem; font-weight: normal; line-height: 1.2; }
 .stat span { color: var(--muted); font-size: 0.85rem; }
-.map { width: 100%; height: 420px; background: #f2f4f2; border: 1px solid var(--line); }
-.map-error { padding: 24px; color: var(--muted); }
-@media (max-width: 640px) { .header-inner { padding: 19px 22px; display: block; } nav { margin-top: 14px; gap: 6px 16px; } main { padding: 42px 22px 72px; } h1 { margin-bottom: 32px; } .map { height: 320px; } }
-.map-cluster { display: grid; place-items: center; border-radius: 50%; background: #743b36; color: #fff; font: 600 12px/1 var(--font); box-shadow: 0 0 0 3px rgba(116, 59, 54, .2); }
-.place-link { border: 0; padding: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; text-align: left; cursor: pointer; }
+@media (max-width: 640px) { .header-inner { padding: 19px 22px; display: block; } nav { margin-top: 14px; gap: 6px 16px; } main { padding: 42px 22px 72px; } h1 { margin-bottom: 32px; } }
 details { border-bottom: 1px solid var(--line); padding: 10px 0; }
 summary { cursor: pointer; }
-details ul { margin: 8px 0 4px; }
+details ul { margin: 12px 0; padding: 0; list-style: none; columns: 185px 3; font-size: 16px; }
+details li { break-inside: avoid; }
+.travel-world { display: block; width: 100%; height: auto; margin: 0 0 20px; border-radius: 6px; }
+@media (max-width: 640px) {
+  .stats { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; }
+  .stat span { display: block; font-size: 13px; line-height: 1.35; }
+}
 .watch-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

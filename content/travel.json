@@ -338,6 +338,13 @@
       "lng": 175.6
     },
     {
+      "name": "Norway",
+      "country": "Norway",
+      "continent": "Europe",
+      "lat": 62,
+      "lng": 10
+    },
+    {
       "name": "Peru",
       "country": "Peru",
       "continent": "South America",
@@ -394,13 +401,6 @@
       "lng": -72.25
     },
     {
-      "name": "US Virgin Islands",
-      "country": "US Virgin Islands",
-      "continent": "North America",
-      "lat": 18.34,
-      "lng": -64.93
-    },
-    {
       "name": "United Arab Emirates",
       "country": "United Arab Emirates",
       "continent": "Asia",
@@ -413,6 +413,13 @@
       "continent": "Europe",
       "lat": 54.3,
       "lng": -2.5
+    },
+    {
+      "name": "US Virgin Islands",
+      "country": "US Virgin Islands",
+      "continent": "North America",
+      "lat": 18.34,
+      "lng": -64.93
     },
     {
       "name": "Vatican City",
