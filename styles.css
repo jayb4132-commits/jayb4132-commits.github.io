@@ -98,3 +98,11 @@ details ul { margin: 8px 0 4px; }
   .place-city.wide figure:only-of-type .place-photo { aspect-ratio: 3 / 2; }
   .place-city { row-gap: 18px; }
 }
+
+.watch-grid:has(> li:nth-child(3):last-child) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.watch-grid:has(> li:nth-child(3):last-child) p { font-size: 1rem; line-height: 1.5; }
+@media (max-width: 700px) {
+  .watch-grid:has(> li:nth-child(3):last-child) { grid-template-columns: 1fr; }
+}
