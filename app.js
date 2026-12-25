@@ -82,8 +82,8 @@ function focusPlace(row) {
     if (!map || !validPoint(row)) return;
     const point = [row.lat, row.lng];
     map.getContainer().scrollIntoView({ behavior: "smooth", block: "center" });
-    map.setView(point, 10, { animate: false });
-    L.popup().setLatLng(point).setContent(el("div", [row.name, row.country].join(", "))).openOn(map);
+    map.setView(point, row.country === "United States" ? 6 : 5, { animate: false });
+    L.popup().setLatLng(point).setContent(el("div", row.name)).openOn(map);
 }
 
 // Merge the closest overlapping markers first, including across grid boundaries.
@@ -134,7 +134,7 @@ function initMap(rows, container) {
                 const row = places[0];
                 L.circleMarker([row.lat, row.lng], {
                     radius: 6, color: "#743b36", fillOpacity: 0.85, weight: 1
-                }).bindPopup(el("div", [row.name, row.country].join(", "))).addTo(layer);
+                }).bindPopup(el("div", row.name)).addTo(layer);
             } else {
                 const icon = L.divIcon({ className: "map-cluster", html: String(places.length), iconSize: [30, 30] });
                 L.marker(map.unproject(point, zoom), { icon, title: places.length + " destinations" })
@@ -146,7 +146,44 @@ function initMap(rows, container) {
     map.on("zoomend", draw);
     draw();
 }
-function renderTravel(data) { const rows = Array.isArray(data.destinations) ? data.destinations : []; if (!rows.length) return; const section = el("section", "", "section"); section.append(el("h2", "Places I've Been")); const stats = el("div", "", "stats"); [[rows.length, "Destinations"], [countUnique(rows, "country"), "Countries & territories"], [countUnique(rows, "continent"), "Continents"]].forEach(([value, label]) => { const stat = el("div", "", "stat"); stat.append(el("strong", String(value)), el("span", label)); stats.append(stat); }); section.append(stats); const container = el("div", "", "map"); container.setAttribute("aria-label", "Interactive travel map"); section.append(container); if (rows.some(row => !validPoint(row))) section.append(el("p", "Some places are listed without a map pin.")); const groups = new Map(); rows.forEach(row => { const country = row.country || "Other"; if (!groups.has(country)) groups.set(country, []); groups.get(country).push(row); }); groups.forEach((places, country) => { const group = el("details"); group.append(el("summary", country + " (" + places.length + ")")); const list = el("ul"); places.forEach(row => { const li = el("li"); if (validPoint(row)) { const button = el("button", row.name, "place-link"); button.type = "button"; button.addEventListener("click", () => focusPlace(row)); li.append(button); } else { li.textContent = row.name; } list.append(li); }); group.append(list); section.append(group); }); main.append(section); initMap(rows, container); }
+function renderTravel(data) {
+    const rows = data.destinations || [];
+    if (!rows.length) return;
+    const states = rows.filter(row => row.country === "United States");
+    const international = rows.filter(row => row.country !== "United States");
+    const section = el("section", "", "section");
+    section.append(el("h2", "Places I've Been"));
+    const stats = el("div", "", "stats");
+    const groups = [[states, "US states"], [international, "Other countries and territories"]];
+    const counts = [[states.length, "US states"], [countUnique(rows, "country"), "Countries & territories"], [countUnique(rows, "continent"), "Continents"]];
+    for (const [value, label] of counts) {
+        const stat = el("div", "", "stat");
+        stat.append(el("strong", String(value)), el("span", label));
+        stats.append(stat);
+    }
+    const container = el("div", "", "map");
+    container.setAttribute("aria-label", "Interactive travel map");
+    section.append(stats, container);
+    for (const [places, label] of groups) {
+        const group = el("details");
+        group.append(el("summary", label + " (" + places.length + ")"));
+        const list = el("ul");
+        for (const row of places) {
+            const item = el("li");
+            if (validPoint(row)) {
+                const button = el("button", row.name, "place-link");
+                button.type = "button";
+                button.addEventListener("click", () => focusPlace(row));
+                item.append(button);
+            } else item.textContent = row.name;
+            list.append(item);
+        }
+        group.append(list);
+        section.append(group);
+    }
+    main.append(section);
+    initMap(rows, container);
+}
 function ideaList(items) {
   const list = el("ul");
   for (const item of items) {
