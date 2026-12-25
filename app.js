@@ -45,7 +45,7 @@ function placesGallery(items) {
   for (const [city, places] of groups) {
     const group = el("section", "", "place-city");
     group.append(el("h3", city));
-    if (places.length > 1 || city === "Austin") group.classList.add("wide");
+    if (places.length > 1) group.classList.add("wide");
     for (const item of places) {
       const figure = el("figure");
       if (item.image) {

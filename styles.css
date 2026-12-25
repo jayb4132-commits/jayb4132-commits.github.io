@@ -74,7 +74,7 @@ details ul { margin: 8px 0 4px; }
 .places { row-gap: 42px; }
 .place-city { grid-template-columns: 1fr; row-gap: 14px; }
 .place-city.wide { grid-column: 1 / -1; grid-template-columns: repeat(2,minmax(0,1fr)); }
-.place-city h3, .place-city figure:only-of-type { grid-column: 1 / -1; }
+.place-city h3, .place-city figure:last-child:nth-of-type(odd) { grid-column: 1 / -1; }
 .place-city figure { margin: 0; }
 .place-photo {
   display: block;
@@ -85,7 +85,7 @@ details ul { margin: 8px 0 4px; }
   cursor: zoom-in;
   aspect-ratio: 3 / 2;
 }
-.place-city.wide figure:only-of-type .place-photo { aspect-ratio: 2.4; }
+.place-city.wide figure:last-child:nth-of-type(odd) .place-photo { aspect-ratio: 2.4; }
 .place-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .photo-caption { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 8px; line-height: 1.35; }
 .photo-caption a { font: 12px/1.4 system-ui,sans-serif; color: var(--muted); text-align: right; }
@@ -95,7 +95,7 @@ details ul { margin: 8px 0 4px; }
 .photo-preview button { display: block; margin: 0 0 8px auto; background: none; border: none; cursor: pointer; font: inherit; }
 @media (max-width: 640px) {
   .places, .place-city.wide { grid-template-columns: 1fr; }
-  .place-city.wide figure:only-of-type .place-photo { aspect-ratio: 3 / 2; }
+  .place-city.wide figure:last-child:nth-of-type(odd) .place-photo { aspect-ratio: 3 / 2; }
   .place-city { row-gap: 18px; }
 }
 
@@ -117,3 +117,5 @@ details ul { margin: 8px 0 4px; }
 .philosophy li { padding-left: .25em; margin-bottom: 1.2em; }
 .philosophy li::marker { color: var(--accent); }
 .philosophy blockquote { margin: .45em 0 0; line-height: 1.6; }
+
+.place-photo img[src$="/anvil.jpg"] { object-position: center 20%; }

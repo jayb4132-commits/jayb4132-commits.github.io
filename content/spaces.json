@@ -22,12 +22,44 @@
           "credit": "HappeningNext"
         },
         {
+          "city": "Houston",
+          "name": "Agnes and Sherman",
+          "image": "images/spaces/agnes-and-sherman.webp",
+          "alt": "Red leather booths and globe lights against golden yellow walls",
+          "photoSource": "https://www.agnesandsherman.com/privatedining",
+          "credit": "Agnes and Sherman"
+        },
+        {
+          "city": "Houston",
+          "name": "Goode Co. Kitchen & Cantina, River Oaks",
+          "image": "images/spaces/goode-co-river-oaks.jpg",
+          "alt": "Sunlight falling across a leather booth beneath framed artwork and shelves of pottery",
+          "photoSource": "https://houston.culturemap.com/news/restaurants-bars/five-new-restaurants-houston/",
+          "credit": "CultureMap Houston"
+        },
+        {
+          "city": "Houston",
+          "name": "Anvil",
+          "image": "images/spaces/anvil.jpg",
+          "alt": "Guests at Anvil’s warmly lit cocktail bar beneath the glowing anvil sign",
+          "photoSource": "https://www.chron.com/entertainment/restaurants-bars/article/Anvil-named-one-of-world-s-best-bars-12220329.php",
+          "credit": "Chron"
+        },
+        {
           "city": "Austin",
           "name": "Matt’s El Rancho",
           "image": "images/spaces/matts-el-rancho.jpg",
           "alt": "Wooden beams, arched doors and warmly lit tables inside Matt’s El Rancho",
           "photoSource": "https://mattselrancho.com/menu/",
           "credit": "Matt’s El Rancho"
+        },
+        {
+          "city": "Cambridge, MA",
+          "name": "Grafton Street Pub & Grill",
+          "image": "images/spaces/grafton-street.jpg",
+          "alt": "Bar stools around the island bar under exposed wooden beams",
+          "photoSource": "https://www.opentable.com/r/park-restaurant-and-bar-cambridge",
+          "credit": "OpenTable"
         },
         {
           "city": "New York City",
