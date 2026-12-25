@@ -97,7 +97,9 @@ details li { break-inside: avoid; }
 .place-city.wide figure:last-child:nth-of-type(odd) .place-photo { aspect-ratio: 2.4; }
 .place-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .photo-caption { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 8px; line-height: 1.35; }
-.photo-caption a { font: 12px/1.4 var(--font); color: var(--muted); text-align: right; }
+.photo-caption .place-name { color: var(--ink); text-decoration-color: #a7b6b4; text-decoration-thickness: 1px; }
+.photo-caption .place-name:hover { color: var(--accent); text-decoration-color: currentColor; }
+.photo-caption a:not(.place-name) { font: 12px/1.4 var(--font); color: var(--muted); text-align: right; }
 .photo-preview { padding: 12px; border: 0; max-width: 94vw; color: var(--ink); }
 .photo-preview::backdrop { background: rgba(12,14,16,.86); }
 .photo-preview img { display: block; max-width: 88vw; max-height: 73vh; margin: auto; }

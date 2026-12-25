@@ -41,6 +41,13 @@ function placesGallery(items) {
     if (!groups.has(item.city)) groups.set(item.city, []);
     groups.get(item.city).push(item);
   }
+  function placeLink(item, title) {
+    const link = safeLink(title, item.url);
+    link.className = "place-name";
+    link.title = item.publication;
+    link.setAttribute("aria-label", title + " (" + item.publication + ")");
+    return link;
+  }
   for (const [city, places] of groups) {
     const group = el("section", "", "place-city");
     group.append(el("h3", city));
@@ -58,13 +65,13 @@ function placesGallery(items) {
         button.addEventListener("click", () => {
           full.src = img.src;
           full.alt = img.alt;
-          caption.replaceChildren(el("span", item.name + ", " + city), safeLink(item.credit, item.photoSource));
+          caption.replaceChildren(placeLink(item, item.name + ", " + city), safeLink(item.credit, item.photoSource));
           preview.showModal();
         });
         figure.append(button);
       }
       const label = el("figcaption", "", "photo-caption");
-      label.append(el("span", item.name));
+      label.append(placeLink(item, item.name));
       if (item.credit) label.append(safeLink(item.credit, item.photoSource));
       figure.append(label);
       group.append(figure);
