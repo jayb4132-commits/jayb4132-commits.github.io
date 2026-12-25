@@ -17,16 +17,22 @@
 - Maryland
 - Massachusetts
 - Missouri
+- Montana
 - Nevada
+- New Hampshire
+- New Jersey
 - New Mexico
 - New York
 - North Carolina
+- Ohio
 - Pennsylvania
 - Rhode Island
 - South Carolina
 - Tennessee
 - Texas
 - Utah
+- Vermont
+- Virginia
 - Washington
 - Wyoming
 

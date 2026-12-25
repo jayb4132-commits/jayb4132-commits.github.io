@@ -107,11 +107,32 @@
       "lng": -92.5
     },
     {
+      "name": "Montana",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 47.052,
+      "lng": -109.633
+    },
+    {
       "name": "Nevada",
       "country": "United States",
       "continent": "North America",
       "lat": 39.3,
       "lng": -116.6
+    },
+    {
+      "name": "New Hampshire",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 43.679,
+      "lng": -71.58
+    },
+    {
+      "name": "New Jersey",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 40.179,
+      "lng": -74.664
     },
     {
       "name": "New Mexico",
@@ -133,6 +154,13 @@
       "continent": "North America",
       "lat": 35.5,
       "lng": -79.4
+    },
+    {
+      "name": "Ohio",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 40.289,
+      "lng": -82.794
     },
     {
       "name": "Pennsylvania",
@@ -175,6 +203,20 @@
       "continent": "North America",
       "lat": 39.3,
       "lng": -111.7
+    },
+    {
+      "name": "Vermont",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 44.069,
+      "lng": -72.667
+    },
+    {
+      "name": "Virginia",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 37.521,
+      "lng": -78.818
     },
     {
       "name": "Washington",
