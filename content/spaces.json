@@ -38,6 +38,22 @@
         },
         {
           "city": "Houston",
+          "name": "Tiny’s Milk & Cookies",
+          "image": "images/spaces/tinys-milk-and-cookies.jpg",
+          "alt": "The illuminated walk-up window on Rice Boulevard in West U at dusk",
+          "credit": "Yelp",
+          "photoSource": "https://www.yelp.com/biz/tinys-milk-and-cookies-houston"
+        },
+        {
+          "city": "Houston",
+          "name": "Tiny’s No. 5 (JMH)",
+          "image": "images/spaces/tinys-no-5.jpg",
+          "alt": "Warm light spilling onto the patio and lawn at Tiny’s No. 5 in West U",
+          "credit": "Texas Style and Substance",
+          "photoSource": "https://texasstyleandsubstance.blogspot.com/2012/08/houston-tinys-no-5.html"
+        },
+        {
+          "city": "Houston",
           "name": "Anvil",
           "image": "images/spaces/anvil.jpg",
           "alt": "Guests at Anvil’s warmly lit cocktail bar beneath the glowing anvil sign",
@@ -107,6 +123,15 @@
           "alt": "A pool table illuminated in the dark bar at The Page",
           "photoSource": "https://www.sfgate.com/places/article/the-page-SF-dive-bar-hosts-80-year-olds-wednesday-15056764.php",
           "credit": "SFGATE"
+        },
+        {
+          "city": "Lake Tahoe",
+          "name": "Gar Woods Grill & Pier",
+          "image": "images/spaces/gar-woods.jpg",
+          "alt": "A sunset view over Lake Tahoe from the balcony above striped umbrellas",
+          "credit": "Gar Woods",
+          "photoSource": "https://www.garwoods.com/banquets.html",
+          "panorama": true
         }
       ],
       "layout": "places"

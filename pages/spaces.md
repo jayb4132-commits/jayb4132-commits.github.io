@@ -6,6 +6,8 @@
 - Central Market, River Oaks ([photo](../images/spaces/central-market.jpg), [source](https://happeningnext.com/event/central-market-concert-series-houston-eid3a0928rdj8))
 - Agnes and Sherman ([photo](../images/spaces/agnes-and-sherman.webp), [source](https://www.agnesandsherman.com/privatedining))
 - Goode Co. Kitchen & Cantina, River Oaks ([photo](../images/spaces/goode-co-river-oaks.jpg), [source](https://houston.culturemap.com/news/restaurants-bars/five-new-restaurants-houston/))
+- Tiny’s Milk & Cookies ([photo](../images/spaces/tinys-milk-and-cookies.jpg), [source](https://www.yelp.com/biz/tinys-milk-and-cookies-houston))
+- Tiny’s No. 5 (JMH) ([photo](../images/spaces/tinys-no-5.jpg), [source](https://texasstyleandsubstance.blogspot.com/2012/08/houston-tinys-no-5.html))
 - Anvil ([photo](../images/spaces/anvil.jpg), [source](https://www.chron.com/entertainment/restaurants-bars/article/Anvil-named-one-of-world-s-best-bars-12220329.php))
 
 ## Austin
@@ -30,3 +32,7 @@
 ## San Francisco
 
 - The Page ([photo](../images/spaces/the-page.jpg), [source](https://www.sfgate.com/places/article/the-page-SF-dive-bar-hosts-80-year-olds-wednesday-15056764.php))
+
+## Lake Tahoe
+
+- Gar Woods Grill & Pier ([photo](../images/spaces/gar-woods.jpg), [source](https://www.garwoods.com/banquets.html))
