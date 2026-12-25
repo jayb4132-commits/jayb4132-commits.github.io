@@ -7,13 +7,13 @@ A lightweight, file-driven personal notebook. The site loads page content from J
 - [Home](pages/home.md)
 - [Spaces and Places](pages/spaces.md)
 - [Watches](pages/watches.md)
-- [Philosophy](pages/philosophy.md)
+- [Ideas](pages/ideas.md)
 
 The site reads JSON from `content/`. Update the corresponding Markdown copy in `pages/` when the published content changes. Keep local editorial notes in `context/`.
 
 ## Editing content
 
-Use `spaces.json` for the gallery, `watches.json` for the collection and wishlist, and `philosophy.json` for the six-item list. Each Philosophy item contains text, links, a quote or a book title. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
+Use `spaces.json` for the gallery, `watches.json` for the collection and wishlist, and `ideas.json` for the Quotes, Career and Concepts sections. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
 
 ## Preview
 

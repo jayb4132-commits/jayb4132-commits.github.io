@@ -121,39 +121,19 @@ details ul { margin: 8px 0 4px; }
   .watch-grid { grid-template-columns: 1fr; }
 }
 
-.philosophy { list-style: none; margin: 0; padding: 0; }
-.philosophy li {
-  display: grid;
-  grid-template-columns: 7rem minmax(0, 1fr);
-  gap: 1.5rem;
-  padding: 1.65rem 0;
-  border-top: 1px solid var(--line);
-}
-.philosophy .kind {
-  color: var(--accent);
-  font-size: .75rem;
-  line-height: 1.8rem;
-  font-weight: 600;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-}
-.philosophy h2 {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: .2rem .65rem;
-  font-size: 1.25rem;
-  line-height: 1.8rem;
-  font-weight: 600;
-  margin: 0;
-}
-.philosophy h2 span { font-size: .95rem; font-weight: 400; color: var(--muted); }
-.philosophy h2 a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: .25em; }
-.philosophy h2 a:hover { color: var(--accent); }
-.philosophy :is(p, blockquote) { margin: .7rem 0 0; font-size: 1.0625rem; line-height: 1.7; }
-@media (max-width: 640px) {
-  .philosophy li { grid-template-columns: 1fr; gap: .25rem; padding: 1.25rem 0; }
-  .philosophy h2 span { flex-basis: 100%; }
-  .philosophy :is(p, blockquote) { font-size: 1rem; }
+.ideas { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.5rem; }
+.ideas h2 { font-size: 1.25rem; color: var(--accent); margin: 0; font-weight: 500; }
+.ideas ul { margin: 0; padding-left: 1.15rem; }
+.ideas li { padding-left: .3rem; }
+.ideas li::marker { color: var(--accent); font-size: .8em; }
+.ideas li + li { margin-top: 1.6rem; }
+.ideas h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.5; }
+.ideas cite { font-weight: 400; }
+.ideas h3 cite { display: inline-block; margin-left: .65rem; font-size: .95rem; color: var(--muted); }
+.ideas :is(p, blockquote) { margin: .4rem 0 0; font-size: 1.0625rem; line-height: 1.7; }
+@media (max-width: 700px) {
+  .ideas { grid-template-columns: 1fr; gap: 1rem; padding: 24px 0; }
+  .ideas h3 cite { display: block; margin: .2rem 0 0; }
+  .ideas :is(p, blockquote) { font-size: 1rem; }
 }
 .place-photo img[src$="/anvil.jpg"] { object-position: center 20%; }
