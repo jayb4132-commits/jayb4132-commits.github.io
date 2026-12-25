@@ -17,7 +17,7 @@
 
 ## Watches on my wishlist
 
-- [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I love a sporty watch, and this one just does it for me. The Oyster bracelet and the blue half of the bezel captivate me. This watch is gorgeous in person.
+- [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I love tool watches that are equally sporty and elegant, and this one just does it for me. The Oyster bracelet and the blue on the bezel are captivating.
 - [Jaeger-LeCoultre Polaris Geographic](https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640) - The rotating city ring at the edge of the dial gives this watch so much personality. The layered lacquer dial is executed perfectly. This watch somehow does a lot without being overdone. I want to travel the world and do everything in this watch. [Compare the blue dial](https://professionalwatches.com/introducing-the-polaris-geographic-wt/)
 - [Zenith El Primero Chronograph](https://www.zenith-watches.com/en_us/products/chronomaster-original) - A legendary movement and my favorite chronograph. The dial is stunning. I can’t decide between black, white, or even the silver dial on older models. [Compare the silver dial](https://www.chrono24.com/zenith/-zenith-032150400--36000vph---961717--id48509453.htm)
 
