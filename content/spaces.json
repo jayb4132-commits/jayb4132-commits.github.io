@@ -7,7 +7,7 @@
       "entries": [
         {
           "city": "Houston",
-          "name": "Lupe Tortilla",
+          "name": "Lupe Tortilla, 2414 Southwest Freeway",
           "image": "images/spaces/lupe-tortilla.jpg",
           "alt": "Sunlight through the trees on Lupe Tortilla’s stone entrance",
           "photoSource": "https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html",
@@ -17,17 +17,17 @@
           "city": "Houston",
           "name": "Central Market, River Oaks",
           "image": "images/spaces/central-market.jpg",
-          "alt": "Rows of green produce under the market lights",
-          "photoSource": "https://www.houstonchronicle.com/business/retail/article/H-E-B-trying-new-tricks-on-Houston-11171513.php",
-          "credit": "Houston Chronicle"
+          "alt": "Central Market’s glass entrance on Westheimer at dusk",
+          "photoSource": "https://happeningnext.com/event/central-market-concert-series-houston-eid3a0928rdj8",
+          "credit": "HappeningNext"
         },
         {
           "city": "Austin",
           "name": "Matt’s El Rancho",
           "image": "images/spaces/matts-el-rancho.jpg",
-          "alt": "Sunlight through the trees over the courtyard fountain at Matt’s El Rancho",
-          "photoSource": "https://maps.apple.com/place?place-id=I47AFBCD8424FAAAE",
-          "credit": "Apple Maps"
+          "alt": "Wooden beams, arched doors and warmly lit tables inside Matt’s El Rancho",
+          "photoSource": "https://mattselrancho.com/menu/",
+          "credit": "Matt’s El Rancho"
         },
         {
           "city": "New York City",
@@ -39,9 +39,9 @@
         },
         {
           "city": "New York City",
-          "name": "BUDDY BUDDY",
+          "name": "BUDDY BUDDY, 340 Bowery",
           "image": "images/spaces/buddy-buddy.jpg",
-          "alt": "Flowers on the central table in the light-filled Bowery coffee bar",
+          "alt": "The coffee counter and stools inside BUDDY BUDDY at 340 Bowery",
           "photoSource": "https://us.buddybuddy.co/pages/new-york",
           "credit": "BUDDY BUDDY"
         },
@@ -65,9 +65,9 @@
           "city": "Mill Valley",
           "name": "Mill Valley Public Library",
           "image": "images/spaces/mill-valley-library.jpg",
-          "alt": "Reading chairs beside a lit fireplace and tall windows overlooking the trees",
-          "photoSource": "https://friendsmvl.org/pages/about",
-          "credit": "Friends of the Mill Valley Library"
+          "alt": "Redwoods beside the library’s tall windows and outdoor staircase",
+          "photoSource": "https://www.millvalleyrecreation.gov/352/Library-of-Things",
+          "credit": "City of Mill Valley"
         },
         {
           "city": "San Francisco",
