@@ -205,6 +205,13 @@
       "lng": 14.2
     },
     {
+      "name": "Bahamas",
+      "country": "Bahamas",
+      "continent": "North America",
+      "lat": 25.044,
+      "lng": -77.355
+    },
+    {
       "name": "Canada",
       "country": "Canada",
       "continent": "North America",
@@ -226,6 +233,13 @@
       "lng": -84.1
     },
     {
+      "name": "Croatia",
+      "country": "Croatia",
+      "continent": "Europe",
+      "lat": 45.1,
+      "lng": 15.2
+    },
+    {
       "name": "Czechia",
       "country": "Czechia",
       "continent": "Europe",
@@ -238,6 +252,13 @@
       "continent": "Europe",
       "lat": 56.1,
       "lng": 9.5
+    },
+    {
+      "name": "Dominican Republic",
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "lat": 18.74,
+      "lng": -70.16
     },
     {
       "name": "Egypt",
@@ -331,6 +352,13 @@
       "lng": -8
     },
     {
+      "name": "Puerto Rico",
+      "country": "Puerto Rico",
+      "continent": "North America",
+      "lat": 18.22,
+      "lng": -66.59
+    },
+    {
       "name": "Russia",
       "country": "Russia",
       "continent": "Europe",
@@ -345,11 +373,32 @@
       "lng": -3.7
     },
     {
+      "name": "St. Barts",
+      "country": "St. Barts",
+      "continent": "North America",
+      "lat": 17.9,
+      "lng": -62.833
+    },
+    {
       "name": "Thailand",
       "country": "Thailand",
       "continent": "Asia",
       "lat": 15.87,
       "lng": 100.99
+    },
+    {
+      "name": "Turks and Caicos",
+      "country": "Turks and Caicos",
+      "continent": "North America",
+      "lat": 21.79,
+      "lng": -72.25
+    },
+    {
+      "name": "US Virgin Islands",
+      "country": "US Virgin Islands",
+      "continent": "North America",
+      "lat": 18.34,
+      "lng": -64.93
     },
     {
       "name": "United Arab Emirates",

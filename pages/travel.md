@@ -34,11 +34,14 @@
 
 - Australia
 - Austria
+- Bahamas
 - Canada
 - Colombia
 - Costa Rica
+- Croatia
 - Czechia
 - Denmark
+- Dominican Republic
 - Egypt
 - France
 - Germany
@@ -52,9 +55,13 @@
 - New Zealand
 - Peru
 - Portugal
+- Puerto Rico
 - Russia
 - Spain
+- St. Barts
 - Thailand
+- Turks and Caicos
+- US Virgin Islands
 - United Arab Emirates
 - United Kingdom
 - Vatican City
