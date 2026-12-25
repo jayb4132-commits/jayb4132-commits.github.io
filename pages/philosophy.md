@@ -12,9 +12,13 @@
 
   > “Everything around you that you call life was made up by people that were no smarter than you, and you can change it, you can influence it, you can build your own things that other people can use.”
 
-- **Tony Robbins**
+- **Stoicism and Buddhism**
 
-  I grew up watching a lot of his videos.
+  I’ve been reading about Stoicism and Buddhism. I’m especially interested in how each approaches detachment.
+
+- **Manifestation**
+
+  I’m curious about the connection between thoughts, actions and outcomes, and what it means to tap into higher vibrations or frequencies.
 
 - **[Climbing the Wrong Hill](https://cdixon.org/2009/09/19/climbing-the-wrong-hill/)** by Chris Dixon
 
