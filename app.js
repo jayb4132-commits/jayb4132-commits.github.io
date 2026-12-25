@@ -99,7 +99,13 @@ function ideaList(items) {
       row.append(paragraph);
     }
     if (item.note) row.append(el("p", item.note));
-    if (item.quote) row.append(el("blockquote", "“" + item.quote + "”"));
+    if (item.quote) {
+      const paragraphs = item.quote.split("\n\n");
+      const quote = el("blockquote");
+      if (paragraphs.length === 1) quote.textContent = "“" + item.quote + "”";
+      else paragraphs.forEach(text => quote.append(el("p", text)));
+      row.append(quote);
+    }
     list.append(row);
   }
   return list;

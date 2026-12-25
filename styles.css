@@ -137,3 +137,5 @@ details ul { margin: 8px 0 4px; }
   .ideas :is(p, blockquote) { font-size: 1rem; }
 }
 .place-photo img[src$="/anvil.jpg"] { object-position: center 20%; }
+
+.ideas blockquote p + p { margin-top: 1em; }
