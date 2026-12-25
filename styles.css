@@ -112,3 +112,8 @@ details ul { margin: 8px 0 4px; }
 @media (max-width: 560px) {
   .watch-grid { grid-template-columns: 1fr; }
 }
+
+.philosophy { max-width: 70ch; padding-left: 1.2em; margin: 0; }
+.philosophy li { padding-left: .25em; margin-bottom: 1.2em; }
+.philosophy li::marker { color: var(--accent); }
+.philosophy blockquote { margin: .45em 0 0; line-height: 1.6; }
