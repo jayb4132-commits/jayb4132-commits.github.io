@@ -34,7 +34,7 @@
 
 - **Detachment**
 
-  I’ve been reading about Stoicism and Buddhism and how each covers detachment. In general, I think the key to happiness is being guarded and intentional about your desires, and I’m constantly re-evaluating mine.
+  I’ve been reading about Stoicism and Buddhism and detachment is a key principle in the pursuit of a happy life.
 
 - **Manifestation**
 
