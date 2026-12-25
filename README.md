@@ -4,6 +4,7 @@ A lightweight, file-driven personal notebook. The site loads page content from J
 
 ## Pages
 
+- [Home](pages/home.md)
 - [Spaces and Places](pages/spaces.md)
 - [Watches](pages/watches.md)
 - [Philosophy](pages/philosophy.md)
