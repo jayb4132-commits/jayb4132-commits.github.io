@@ -16,7 +16,7 @@ In travel.json, add destination objects to destinations. Use name, country, cont
 
 The map plots destinations with valid coordinates. Counts are calculated from the destination array and unique nonempty country and continent values; use consistent names. Favorites and recommendations belong in sections, separately from travel history.
 
-JSON requires double quotes and commas between entries, but no trailing comma after the last entry. Empty arrays keep sections empty. Coffee and restaurants files are retained as unused backups; Spaces I like is the active page.
+JSON requires double quotes and commas between entries, but no trailing comma after the last entry. Empty arrays keep sections empty. Spaces is the active page.
 
 ## Preview
 
