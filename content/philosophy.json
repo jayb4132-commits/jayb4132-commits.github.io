@@ -28,16 +28,19 @@
       "note": "I’m curious about the connection between thoughts, actions and outcomes, and what it means to tap into higher vibrations or frequencies."
     },
     {
-      "kind": "Essay",
-      "title": "Climbing the Wrong Hill",
-      "author": "Chris Dixon",
-      "url": "https://cdixon.org/2009/09/19/climbing-the-wrong-hill/"
-    },
-    {
-      "kind": "Book",
-      "title": "Range",
-      "author": "David Epstein",
-      "note": "Range and Chris Dixon’s essay “Climbing the Wrong Hill” were two of the biggest influences on my decision to pursue a “portfolio career.”"
+      "kind": "Career",
+      "title": "Portfolio Career",
+      "parts": [
+        {
+          "book": "Range"
+        },
+        " by David Epstein and Chris Dixon’s essay ",
+        {
+          "label": "“Climbing the Wrong Hill”",
+          "url": "https://cdixon.org/2009/09/19/climbing-the-wrong-hill/"
+        },
+        " were two of the biggest influences on my decision to pursue a portfolio career."
+      ]
     }
   ]
 }

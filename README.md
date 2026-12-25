@@ -13,7 +13,7 @@ The site reads JSON from `content/`. Update the corresponding Markdown copy in `
 
 ## Editing content
 
-Use `spaces.json` for the gallery, `watches.json` for the collection and wishlist, and `philosophy.json` for the seven-item list. Each Philosophy item contains text, links, a quote or a book title. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
+Use `spaces.json` for the gallery, `watches.json` for the collection and wishlist, and `philosophy.json` for the six-item list. Each Philosophy item contains text, links, a quote or a book title. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
 
 ## Preview
 

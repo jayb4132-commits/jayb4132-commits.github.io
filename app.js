@@ -90,6 +90,15 @@ function renderPhilosophy(items) {
     heading.append(item.url ? safeLink(item.title, item.url) : item.title);
     if (item.author) heading.append(el("span", "by " + item.author));
     body.append(heading);
+    if (item.parts) {
+      const paragraph = el("p");
+      for (const part of item.parts) {
+        if (typeof part === "string") paragraph.append(part);
+        else if (part.book) paragraph.append(el("cite", part.book));
+        else if (part.url) paragraph.append(safeLink(part.label, part.url));
+      }
+      body.append(paragraph);
+    }
     if (item.note) body.append(el("p", item.note));
     if (item.quote) body.append(el("blockquote", "“" + item.quote + "”"));
     row.append(el("span", item.kind, "kind"), body);
