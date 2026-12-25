@@ -83,20 +83,17 @@ function initMap(rows, container) { if (!window.L) { container.classList.add("ma
 function renderTravel(data) { const rows = Array.isArray(data.destinations) ? data.destinations : []; if (!rows.length) return; const section = el("section", "", "section"); section.append(el("h2", "Places I've Been")); const stats = el("div", "", "stats"); [[rows.length, "Destinations"], [countUnique(rows, "country"), "Countries & territories"], [countUnique(rows, "continent"), "Continents"]].forEach(([value, label]) => { const stat = el("div", "", "stat"); stat.append(el("strong", String(value)), el("span", label)); stats.append(stat); }); section.append(stats); const container = el("div", "", "map"); container.setAttribute("aria-label", "Interactive travel map"); section.append(container); if (rows.some(row => !validPoint(row))) section.append(el("p", "Some places are listed without a map pin.")); const groups = new Map(); rows.forEach(row => { const country = row.country || "Other"; if (!groups.has(country)) groups.set(country, []); groups.get(country).push(row); }); groups.forEach((places, country) => { const group = el("details"); group.append(el("summary", country + " (" + places.length + ")")); const list = el("ul"); places.forEach(row => { const li = el("li"); if (validPoint(row)) { const button = el("button", row.name, "place-link"); button.type = "button"; button.addEventListener("click", () => focusPlace(row)); li.append(button); } else { li.textContent = row.name; } list.append(li); }); group.append(list); section.append(group); }); main.append(section); initMap(rows, container); }
 function renderPhilosophy(items) {
   const list = el("ul", "", "philosophy");
-  for (const parts of items) {
-    const li = el("li");
-    for (const part of parts) {
-      if (typeof part === "string") li.append(part);
-      else if (part.url) li.append(safeLink(part.label, part.url));
-      else if (part.book) li.append(el("cite", part.book));
-      else if (part.quote) {
-        const quote = el("blockquote");
-        const text = "“" + part.quote + "”";
-        quote.append(part.bold ? el("strong", text) : text);
-        li.append(quote);
-      }
-    }
-    list.append(li);
+  for (const item of items) {
+    const row = el("li");
+    const body = el("div");
+    const heading = el("h2");
+    heading.append(item.url ? safeLink(item.title, item.url) : item.title);
+    if (item.author) heading.append(el("span", "by " + item.author));
+    body.append(heading);
+    if (item.note) body.append(el("p", item.note));
+    if (item.quote) body.append(el("blockquote", "“" + item.quote + "”"));
+    row.append(el("span", item.kind, "kind"), body);
+    list.append(row);
   }
   main.append(list);
 }

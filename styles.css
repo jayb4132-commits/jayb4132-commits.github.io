@@ -121,9 +121,39 @@ details ul { margin: 8px 0 4px; }
   .watch-grid { grid-template-columns: 1fr; }
 }
 
-.philosophy { max-width: 70ch; padding-left: 1.2em; margin: 0; }
-.philosophy li { padding-left: .25em; margin-bottom: 1.2em; }
-.philosophy li::marker { color: var(--accent); }
-.philosophy blockquote { margin: .45em 0 0; line-height: 1.6; }
-
+.philosophy { list-style: none; margin: 0; padding: 0; }
+.philosophy li {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.65rem 0;
+  border-top: 1px solid var(--line);
+}
+.philosophy .kind {
+  color: var(--accent);
+  font-size: .75rem;
+  line-height: 1.8rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.philosophy h2 {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .65rem;
+  font-size: 1.25rem;
+  line-height: 1.8rem;
+  font-weight: 600;
+  margin: 0;
+}
+.philosophy h2 span { font-size: .95rem; font-weight: 400; color: var(--muted); }
+.philosophy h2 a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: .25em; }
+.philosophy h2 a:hover { color: var(--accent); }
+.philosophy :is(p, blockquote) { margin: .7rem 0 0; font-size: 1.0625rem; line-height: 1.7; }
+@media (max-width: 640px) {
+  .philosophy li { grid-template-columns: 1fr; gap: .25rem; padding: 1.25rem 0; }
+  .philosophy h2 span { flex-basis: 100%; }
+  .philosophy :is(p, blockquote) { font-size: 1rem; }
+}
 .place-photo img[src$="/anvil.jpg"] { object-position: center 20%; }
