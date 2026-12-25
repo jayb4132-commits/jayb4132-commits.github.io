@@ -38,4 +38,4 @@
 
 - **Manifestation**
 
-  I’m curious about the connection between thoughts, actions and outcomes, and what it means to tap into higher vibrations or frequencies.
+  I’m curious about the connection between thoughts, actions and outcomes, and the art of tapping into higher vibrations / frequencies as a means of unlocking a bigger life.
