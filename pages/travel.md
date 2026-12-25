@@ -35,6 +35,7 @@
 - Australia
 - Austria
 - Bahamas
+- Belgium
 - Canada
 - Colombia
 - Costa Rica
