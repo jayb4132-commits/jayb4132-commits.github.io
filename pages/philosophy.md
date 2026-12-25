@@ -23,3 +23,5 @@
 - **[Climbing the Wrong Hill](https://cdixon.org/2009/09/19/climbing-the-wrong-hill/)** by Chris Dixon
 
 - **Range** by David Epstein
+
+  Range and Chris Dixon’s essay “Climbing the Wrong Hill” were two of the biggest influences on my decision to pursue a “portfolio career.”
