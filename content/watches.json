@@ -33,7 +33,7 @@
       ]
     },
     {
-      "title": "Watches on my shortlist",
+      "title": "Watches on my wishlist",
       "entries": [
         {
           "name": "Rolex GMT-Master II “Batman”",
@@ -54,9 +54,9 @@
         {
           "name": "Zenith El Primero Chronograph",
           "url": "https://www.zenith-watches.com/en_us/products/chronomaster-original",
-          "image": "images/watches/zenith.jpg",
-          "photoSource": "https://www.uhrinstinkt.de/products/zenith-chronomaster-original-03-3200-3600-69-m3200",
-          "detail": "Chronomaster Original shown."
+          "image": "images/watches/zenith-black.jpg",
+          "photoSource": "https://www.watchesofswitzerland.com/en-int/products/zenith-chronomaster-03-3200-3600-22-m3200-17640967",
+          "detail": "Chronomaster Original with a black dial and steel bracelet."
         }
       ]
     }
