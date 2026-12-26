@@ -19,7 +19,7 @@
 
 - [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I like tool watches that are both sporty and elegant. The polished links on the Oyster bracelet and the blue bezel pull me in.
 - [Rolex GMT-Master II “Pepsi”](https://shop.getbezel.com/watches/rolex/gmt-master-ii-%22pepsi%22-oyster/ref-126710blro-0002/id-88) - Iconic. The red and blue are a perfect combo.
-- [Jaeger-LeCoultre Polaris Geographic WT](https://www.the1916company.com/pre-owned/jaeger-lecoultre/polaris/5053805/) - A turn of the crown cycles through 24 cities and sets the second time zone. I love how the blue fades to black at the edge of the dial. This watch makes me want to go on an adventure. [Compare the gray dial](https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640)
+- [Jaeger-LeCoultre Polaris Geographic WT](https://www.the1916company.com/pre-owned/jaeger-lecoultre/polaris/5053805/) - A turn of the crown cycles through 24 cities and sets the second time zone. I love how the blue fades to black at the edge of the dial. This watch makes me want to go on an adventure. [I also like the gray dial](https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640)
 - [Zenith Chronomaster Original](https://www.zenith-watches.com/en_us/product/chronomaster-original-03-3200-3600-69-c902) - My favorite chronograph, powered by the El Primero. I’m torn between black, white and the silver of the older dials. [Compare the silver dial](https://www.chrono24.com/zenith/-zenith-032150400--36000vph---961717--id48509453.htm)
 
 ## Photo sources
