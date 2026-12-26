@@ -36,11 +36,11 @@ Most things in life are a power law.
 
 **Detachment**
 
-I’ve been reading about Stoicism and Buddhism and detachment is a key principle in the pursuit of a happy life.
+I’ve been reading about Buddhism and Stoicism. I’m drawn to the tension between ambition and detachment. How do you want great things for yourself without needing them to be happy?
 
 **Manifestation**
 
-I’m curious about the connection between thoughts, actions and outcomes, and the art of tapping into higher vibrations / frequencies as a means of unlocking a bigger life.
+I’m curious about how our thoughts shape our energy, our energy shapes our actions, and our actions shape our outcomes. I think a lot about how much of our reality we can consciously create.
 
 **Portfolio Career**
 
