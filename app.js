@@ -110,7 +110,7 @@ function renderTravel(data) {
         continents.get(row.continent).add(row.country);
     }
     const world = el("img", "", "travel-world");
-    world.src = "images/world.svg?v=cambodia";
+    world.src = "images/world.svg?v=idaho";
     world.alt = "Visited countries, territories and US states are shaded green. Lists by continent follow.";
     world.width = 1000;
     world.height = 455;

@@ -58,6 +58,13 @@
       "lng": -156.33
     },
     {
+      "name": "Idaho",
+      "country": "United States",
+      "continent": "North America",
+      "lat": 44.35,
+      "lng": -114.613
+    },
+    {
       "name": "Illinois",
       "country": "United States",
       "continent": "North America",

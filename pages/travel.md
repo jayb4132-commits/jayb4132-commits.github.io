@@ -51,6 +51,7 @@
   - Florida
   - Georgia
   - Hawaii
+  - Idaho
   - Illinois
   - Kentucky
   - Louisiana

@@ -23,7 +23,7 @@ function travelGlobe(fallback) {
     const regions = {};
     function loadRegions(key) {
       if (regions[key]) return;
-      regions[key] = fetch("images/" + key + ".json")
+      regions[key] = fetch("images/" + key + ".json?v=idaho")
         .then(response => response.json())
         .then(map => { regions[key] = map; showPlace(); })
         .catch(() => { delete regions[key]; });
@@ -78,7 +78,7 @@ function travelGlobe(fallback) {
         if (token !== generation || !panel.isConnected) return;
         await Promise.all(pending.slice(k,k+4).map(async key => {
           const image = new Image();
-          image.src = "images/atlas/" + key + ".png";
+          image.src = "images/atlas/" + key + ".png?v=idaho";
           try {
             await image.decode();
             if (token !== generation || !panel.isConnected) return;
@@ -244,6 +244,6 @@ function travelGlobe(fallback) {
     panel.replaceChildren(sphere,controls);
     loadRegions("regions");
   };
-  atlas.src = "images/atlas.png";
+  atlas.src = "images/atlas.png?v=idaho";
   return panel;
 }
