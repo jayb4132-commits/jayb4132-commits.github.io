@@ -103,7 +103,7 @@ details li { break-inside: avoid; }
   z-index:3;
 }
 .watch-photo img { position:absolute; inset:8% 5%; width:90%; height:84%; object-fit:contain; mix-blend-mode:multiply; filter:drop-shadow(2px 7px 4px #442b171c); }
-.watch-photo img[src$="batman.png"] { inset:1% 0; width:100%; height:98%; }
+.watch-photo img:is([src$="batman.png"],[src$="pepsi.png"]) { inset:1% 0; width:100%; height:98%; }
 .watch-glass {
   position:relative; z-index:2; display:grid; align-content:center; gap:12px;
   background:var(--grain),#fff8e8ef; margin:5px; padding:14px;
@@ -297,3 +297,8 @@ main :is(h2,h3)[tabindex] { scroll-margin-top:32px; }
 .globe-controls button:disabled { opacity:.38; cursor:default; }
 .globe-controls button:enabled:hover { color:var(--ink); }
 .sphere canvas:focus-visible { outline:2px solid var(--accent); outline-offset:10px; }
+
+@supports (grid-template-rows: subgrid) {
+  .watch-grid li { display:grid; grid-row:span 3; grid-template-rows:subgrid; row-gap:0; }
+  .watch-photo { align-self:stretch; }
+}

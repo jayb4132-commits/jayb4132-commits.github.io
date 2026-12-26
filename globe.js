@@ -23,8 +23,45 @@ function travelGlobe(fallback) {
     const maxZoom = 5;
     const rad = Math.PI/180;
     const clamp = a => Math.max(-89,Math.min(89,a));
+    // At rest, refine only visible regions from a 14,400 × 7,200 atlas.
+    const tileSize = 1200;
+    const tiles = new Map();
+    let generation = 0;
+    async function refine(keys, indices, output, data, token) {
+      const scratch = document.createElement("canvas");
+      scratch.width = scratch.height = tileSize;
+      const brush = scratch.getContext("2d", {willReadFrequently:true});
+      const pending = [...keys].filter(k => !tiles.has(k));
+      for (const key of tiles.keys()) if (!keys.has(key)) tiles.delete(key);
+      for (let k = 0; k < pending.length; k += 4) {
+        if (token !== generation || !panel.isConnected) return;
+        await Promise.all(pending.slice(k,k+4).map(async key => {
+          const image = new Image();
+          image.src = "images/atlas/" + key + ".png";
+          try {
+            await image.decode();
+            if (token !== generation || !panel.isConnected) return;
+            brush.drawImage(image,0,0);
+            tiles.set(key,new Uint32Array(brush.getImageData(0,0,tileSize,tileSize).data.buffer));
+          } catch { /* The low-resolution atlas remains visible while offline. */ }
+        }));
+      }
+      if (token !== generation || !panel.isConnected) return;
+      const area = tileSize*tileSize;
+      const lookup = Array.from({length:72},(_,i)=>tiles.get(i));
+      for (let i=0;i<indices.length;i++) {
+        const point = indices[i]-1;
+        if (point < 0) continue;
+        const tile = lookup[Math.floor(point/area)];
+        if (tile) output[i] = tile[point%area];
+      }
+      ctx.putImageData(data,0,0);
+    }
     function draw(moving = false) {
-      const n = moving ? 400 : 920;
+      const token = ++generation;
+      const n = moving ? 540 : 1024;
+      const indices = !moving && zoom > 1.1 ? new Uint32Array(n*n) : null;
+      const keys = new Set();
       if (canvas.width !== n) canvas.width = canvas.height = n;
       const data = ctx.createImageData(n,n);
       const output = new Uint32Array(data.data.buffer);
@@ -37,12 +74,20 @@ function travelGlobe(fallback) {
           const x = ((2*i+1)/n-1)/zoom;
           if (x*x + y*y > 1/(zoom*zoom)) continue;
           const z = Math.sqrt(span-x*x);
-          const u = Math.floor(shift+w*Math.atan2(x,z*cos-y*sin)/(2*Math.PI)+w)%w;
-          const v = Math.min(h-1,Math.floor(h*(.5-Math.asin(y*cos+z*sin)/Math.PI)));
-          output[j*n+i] = pixels[v*w+u];
+          const u = (shift+w*Math.atan2(x,z*cos-y*sin)/(2*Math.PI)+w)%w;
+          const v = Math.min(h-.001,h*(.5-Math.asin(Math.max(-1,Math.min(1,y*cos+z*sin)))/Math.PI));
+          output[j*n+i] = pixels[Math.floor(v)*w+Math.floor(u)];
+          if (indices) {
+            const tx = Math.floor(u*4), ty = Math.floor(v*4);
+            const key = Math.floor(ty/tileSize)*12+Math.floor(tx/tileSize);
+            keys.add(key);
+            indices[j*n+i] = (key*tileSize + ty%tileSize)*tileSize + tx%tileSize+1;
+          }
         }
       }
       ctx.putImageData(data,0,0);
+      if (indices) refine(keys, indices, output, data, token);
+      else if (!moving) tiles.clear();
       controls.querySelector('[aria-label="Zoom out"]').disabled = zoom === 1;
       controls.querySelector('[aria-label="Zoom in"]').disabled = zoom === maxZoom;
     }
