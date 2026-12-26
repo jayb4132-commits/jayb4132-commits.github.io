@@ -234,7 +234,7 @@ function renderMusic(data) {
     player.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
     player.allowFullscreen = true;
     player.src = "https://open.spotify.com/embed/playlist/" + id + "?utm_source=generator";
-    section.append(el("h2", name), player, safeLink("Open in Spotify ↗", "https://open.spotify.com/playlist/" + id));
+    section.append(el("h2", name), player);
     main.append(section);
   }
 }
