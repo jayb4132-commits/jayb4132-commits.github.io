@@ -171,10 +171,9 @@
         {
           "city": "New York City",
           "name": "Radiant Café & Wine Bar",
-          "image": "images/spaces/radiant-waverly.jpg",
-          "alt": "Potted greenery frames the open doors at Radiant Café & Wine Bar on Waverly Place.",
+          "image": "images/spaces/radiant-outdoor.png",
+          "alt": "Guests at outdoor café tables among planters at Radiant Café & Wine Bar on Waverly Place.",
           "url": "https://radiant.nyc/",
-          "photoSource": "https://static.goto-where.com/83596-albums-3.jpg",
           "fullFrame": true
         },
         {

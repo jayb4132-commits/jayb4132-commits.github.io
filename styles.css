@@ -142,6 +142,10 @@ details li { break-inside: avoid; }
   justify-self: center;
   width: min(100%, 406px);
 }
+.place-city figure:has(img[src$="/radiant-outdoor.png"]) {
+  justify-self: center;
+  width: min(100%, 275px);
+}
 .place-city { grid-template-columns: 1fr; row-gap: 14px; }
 .place-city.wide { grid-column: 1 / -1; grid-template-columns: repeat(2,minmax(0,1fr)); }
 .place-city h3, .section > h2:has(+ .watch-grid) {
