@@ -4,7 +4,7 @@ Places that hold a special place in my heart
 
 ## Houston
 
-- [Lupe Tortilla, 2414 Southwest Freeway](https://tex-mex.com/west-university-downtown/) (next to Academy) · [FSR](https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/) · [Photo](../images/spaces/lupe-tortilla.jpg) · [Credit](https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html)
+- [Lupe Tortilla](https://tex-mex.com/west-university-downtown/) · [FSR](https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/) · [Photo](../images/spaces/lupe-tortilla-west-u.png)
 - [Central Market, River Oaks](https://www.centralmarket.com/) · [Houston Press](https://www.houstonpress.com/restaurants/central-market-houstons-10million-renovation-2017-9448097/) · [Photo](../images/spaces/central-market-produce.jpg) · [Credit](https://www.houstonchronicle.com/food/article/Central-Market-renovation-adds-shopping-features-11147791.php)
 - [Agnes and Sherman](https://www.agnesandsherman.com/) · [Houston Chronicle](https://www.houstonchronicle.com/food-restaurants/reviews/article/agnes-sherman-restaurant-review-21291222.php) · [Photo](../images/spaces/agnes-and-sherman-dinner.jpg) · [Credit](https://www.theinfatuation.com/houston/reviews/agnes-and-sherman)
 - [Goode Co. Kitchen & Cantina, River Oaks](https://kitchenandcantina.com/locations/river-oaks/) · [CultureMap Houston](https://houston.culturemap.com/news/restaurants-bars/goodeco-kitchen-cantina-river-oaks/) · [Photo](../images/spaces/goode-co-river-oaks-dining.jpg) · [Credit](https://kitchenandcantina.com/locations/river-oaks/)

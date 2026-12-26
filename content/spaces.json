@@ -7,11 +7,9 @@
       "entries": [
         {
           "city": "Houston",
-          "name": "Lupe Tortilla, 2414 Southwest Freeway",
-          "image": "images/spaces/lupe-tortilla.jpg",
-          "alt": "Sunlight through the trees on Lupe Tortilla’s stone entrance",
-          "photoSource": "https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html",
-          "credit": "Tripadvisor",
+          "name": "Lupe Tortilla",
+          "image": "images/spaces/lupe-tortilla-west-u.png",
+          "alt": "Lupe Tortilla’s stone archway and red patio umbrellas under a clear blue sky",
           "publication": "FSR",
           "url": "https://tex-mex.com/west-university-downtown/",
           "articleUrl": "https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/"

@@ -66,7 +66,8 @@ function placesGallery(items) {
         button.addEventListener("click", () => {
           full.src = img.src;
           full.alt = img.alt;
-          caption.replaceChildren(placeLink(item, item.name + ", " + city), safeLink("Photo by " + item.credit, item.photoSource));
+          caption.replaceChildren(placeLink(item, item.name + ", " + city));
+          if (item.credit && item.photoSource) caption.append(safeLink("Photo by " + item.credit, item.photoSource));
           preview.showModal();
         });
         figure.append(button);
