@@ -44,4 +44,4 @@ I’m curious about how our thoughts shape our energy, our energy shapes our act
 
 **Portfolio Career**
 
-*Range* by David Epstein and Chris Dixon’s essay [“Climbing the Wrong Hill”](https://cdixon.org/2009/09/19/climbing-the-wrong-hill/) were two of the biggest influences on my decision to pursue a portfolio career.
+*Range* by David Epstein and Chris Dixon’s essay [“Climbing the Wrong Hill”](https://cdixon.org/2009/09/19/climbing-the-wrong-hill/) were two of the biggest influences on my decision to try new paths in pursuit of a career that suits me and is 1 of 1.
