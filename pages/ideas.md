@@ -32,7 +32,7 @@
 
 **Pareto Principle**
 
-Most things in life are a power law.
+Most things in life follow a power law. A small number of decisions, relationships and pursuits have an outsized impact on our lives. I try to be intentional about identifying those things.
 
 **Detachment**
 
