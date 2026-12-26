@@ -35,7 +35,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   font-weight: 600;
   letter-spacing: -.025em;
 }
-.brand::before { content: ""; display: inline-block; vertical-align: middle; width: 1.3em; height: 1.3em; margin-right: 10px; mix-blend-mode: multiply; background: url("images/oak-outline-96.png") center / contain no-repeat; }
 .brand { font-size: 1.65rem; line-height: 1.2; color: var(--ink); text-decoration: none; white-space: nowrap; }
 nav { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 15px; }
 nav a { color: var(--muted); text-decoration: none; }
