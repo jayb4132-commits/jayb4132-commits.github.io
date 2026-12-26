@@ -6,7 +6,7 @@
 
 > “A ship is safe in a harbor, but that is not what ships are built for.”
 
-**Often attributed to Confucius**
+**Confucius**
 
 > “We have two lives, and the second begins when we realize we only have one.”
 
