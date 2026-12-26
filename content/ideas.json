@@ -30,26 +30,6 @@
       ]
     },
     {
-      "title": "Career",
-      "layout": "ideas",
-      "entries": [
-        {
-          "title": "Portfolio Career",
-          "parts": [
-            {
-              "book": "Range"
-            },
-            " by David Epstein and Chris Dixon’s essay ",
-            {
-              "label": "“Climbing the Wrong Hill”",
-              "url": "https://cdixon.org/2009/09/19/climbing-the-wrong-hill/"
-            },
-            " were two of the biggest influences on my decision to pursue a portfolio career."
-          ]
-        }
-      ]
-    },
-    {
       "title": "Concepts",
       "layout": "ideas",
       "entries": [
@@ -64,6 +44,20 @@
         {
           "title": "Manifestation",
           "note": "I’m curious about the connection between thoughts, actions and outcomes, and the art of tapping into higher vibrations / frequencies as a means of unlocking a bigger life."
+        },
+        {
+          "title": "Portfolio Career",
+          "parts": [
+            {
+              "book": "Range"
+            },
+            " by David Epstein and Chris Dixon’s essay ",
+            {
+              "label": "“Climbing the Wrong Hill”",
+              "url": "https://cdixon.org/2009/09/19/climbing-the-wrong-hill/"
+            },
+            " were two of the biggest influences on my decision to pursue a portfolio career."
+          ]
         }
       ]
     }
