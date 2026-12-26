@@ -180,6 +180,17 @@
           "articleUrl": "https://www.sfgate.com/food/article/the-page-san-francisco-dive-bar-18362731.php"
         },
         {
+          "city": "Santa Monica",
+          "name": "Hillstone",
+          "image": "images/spaces/hillstone-santa-monica.png",
+          "alt": "Amber pendant lights above diners and leather booths in the wood-paneled dining room at Hillstone in Santa Monica.",
+          "url": "https://www.hillstonerestaurant.com/locations/santamonica/",
+          "publication": "The Infatuation",
+          "articleUrl": "https://www.theinfatuation.com/los-angeles/reviews/hillstone-santa-monica",
+          "panorama": true,
+          "fullFrame": true
+        },
+        {
           "city": "Lake Tahoe",
           "name": "Gar Woods Grill & Pier",
           "image": "images/spaces/gar-woods-dock.webp",

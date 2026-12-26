@@ -36,6 +36,10 @@ that hold a special place in my heart
 
 - [The Page](https://www.thepagebar.com/) · [SFGATE](https://www.sfgate.com/food/article/the-page-san-francisco-dive-bar-18362731.php) · [Photo](../images/spaces/the-page.jpg) · [Credit](https://www.sfgate.com/places/article/the-page-SF-dive-bar-hosts-80-year-olds-wednesday-15056764.php)
 
+## Santa Monica
+
+- [Hillstone](https://www.hillstonerestaurant.com/locations/santamonica/) · [The Infatuation](https://www.theinfatuation.com/los-angeles/reviews/hillstone-santa-monica) · [Photo](../images/spaces/hillstone-santa-monica.png)
+
 ## Lake Tahoe
 
 - [Gar Woods Grill & Pier](https://www.garwoods.com/) · [Tahoe Magazine](https://www.tahoemagazine.com/history-of-the-wet-woody/) · [Photo](../images/spaces/gar-woods-dock.webp) · [Credit](https://www.tahoeunveiled.com/vendor/gar-woods)
