@@ -4,13 +4,14 @@ Places that hold a special place in my heart
 
 ## Houston
 
-- [Lupe Tortilla, 2414 Southwest Freeway](https://tex-mex.com/locations/) (next to Academy) · [FSR](https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/) · [Photo](../images/spaces/lupe-tortilla.jpg) · [Credit](https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html)
+- [Lupe Tortilla, 2414 Southwest Freeway](https://tex-mex.com/west-university-downtown/) (next to Academy) · [FSR](https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/) · [Photo](../images/spaces/lupe-tortilla.jpg) · [Credit](https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html)
 - [Central Market, River Oaks](https://www.centralmarket.com/) · [Houston Press](https://www.houstonpress.com/restaurants/central-market-houstons-10million-renovation-2017-9448097/) · [Photo](../images/spaces/central-market.jpg) · [Credit](https://happeningnext.com/event/central-market-concert-series-houston-eid3a0928rdj8)
 - [Agnes and Sherman](https://www.agnesandsherman.com/) · [Houston Chronicle](https://www.houstonchronicle.com/food-restaurants/reviews/article/agnes-sherman-restaurant-review-21291222.php) · [Photo](../images/spaces/agnes-and-sherman-dining-room.jpg) · [Credit](https://www.agnesandsherman.com/privatedining)
 - [Goode Co. Kitchen & Cantina, River Oaks](https://kitchenandcantina.com/locations/river-oaks/) · [CultureMap Houston](https://houston.culturemap.com/news/restaurants-bars/goodeco-kitchen-cantina-river-oaks/) · [Photo](../images/spaces/goode-co-river-oaks.jpg) · [Credit](https://houston.culturemap.com/news/restaurants-bars/five-new-restaurants-houston/)
 - [Local Foods, Rice Village](https://www.localfoodstexas.com/location/local-foods-rice-village/) · [The Infatuation](https://www.theinfatuation.com/houston/reviews/local-foods-rice-village) · [Photo](../images/spaces/local-foods-rice-village.jpg) · [Credit](https://www.localfoodstexas.com/gallery/rice-village/)
 - [Tiny’s No. 5 (JMH)](https://tinyboxwoods.com/location/tinys-no-5/) · [The Infatuation](https://www.theinfatuation.com/houston/reviews/tinys-no-5) · [Photo](../images/spaces/tinys-no-5.jpg) · [Credit](https://texasstyleandsubstance.blogspot.com/2012/08/houston-tinys-no-5.html)
-- [Anvil](https://www.anvilhouston.com/) · [Condé Nast Traveler](https://www.cntraveler.com/bars/houston/anvil-bar-and-refuge) · [Photo](../images/spaces/anvil.jpg) · [Credit](https://www.chron.com/entertainment/restaurants-bars/article/Anvil-named-one-of-world-s-best-bars-12220329.php)
+- [The Buffalo Grille, West U](https://www.thebuffalogrille.com/locations) · [CultureMap Houston](https://houston.culturemap.com/news/restaurants-bars/adair-concepts-acquired-buffalo-grille/) · [Photo](../images/spaces/buffalo-grille-west-u.jpg) · [Credit](https://www.holahouston.com/listings/the-buffalo-grille-west-u/21828/)
+- [Anvil, Montrose](https://www.anvilhouston.com/) · [Condé Nast Traveler](https://www.cntraveler.com/bars/houston/anvil-bar-and-refuge) · [Photo](../images/spaces/anvil.jpg) · [Credit](https://www.chron.com/entertainment/restaurants-bars/article/Anvil-named-one-of-world-s-best-bars-12220329.php)
 
 ## Austin
 

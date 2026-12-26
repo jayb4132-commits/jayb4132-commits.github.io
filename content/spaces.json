@@ -13,7 +13,7 @@
           "photoSource": "https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html",
           "credit": "Tripadvisor",
           "publication": "FSR",
-          "url": "https://tex-mex.com/locations/",
+          "url": "https://tex-mex.com/west-university-downtown/",
           "articleUrl": "https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/"
         },
         {
@@ -73,7 +73,18 @@
         },
         {
           "city": "Houston",
-          "name": "Anvil",
+          "name": "The Buffalo Grille, West U",
+          "image": "images/spaces/buffalo-grille-west-u.jpg",
+          "alt": "Morning light through the windows of The Buffalo Grille’s busy West U dining room",
+          "photoSource": "https://www.holahouston.com/listings/the-buffalo-grille-west-u/21828/",
+          "credit": "Hola Houston",
+          "publication": "CultureMap Houston",
+          "url": "https://www.thebuffalogrille.com/locations",
+          "articleUrl": "https://houston.culturemap.com/news/restaurants-bars/adair-concepts-acquired-buffalo-grille/"
+        },
+        {
+          "city": "Houston",
+          "name": "Anvil, Montrose",
           "image": "images/spaces/anvil.jpg",
           "alt": "Guests at Anvil’s warmly lit cocktail bar beneath the glowing anvil sign",
           "photoSource": "https://www.chron.com/entertainment/restaurants-bars/article/Anvil-named-one-of-world-s-best-bars-12220329.php",
