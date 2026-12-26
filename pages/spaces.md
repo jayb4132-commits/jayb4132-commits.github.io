@@ -28,6 +28,8 @@ that hold a special place in my heart
 - [BUDDY BUDDY, 340 Bowery](https://us.buddybuddy.co/pages/new-york) (by the East Village) · [EV Grieve](https://evgrieve.com/2025/10/a-brussels-based-nut-butter-coffee-bar.html) · [Photo](../images/spaces/buddy-buddy-bowery.jpg) · [Credit](https://www.postcard.inc/places/buddy-buddy-nut-butter-coffee-bar-new-york-BH-Ua5HRmoB) (by the East Village)
 - [Lure Fishbar](https://www.lurefishbar.com/) · [The Infatuation](https://www.theinfatuation.com/new-york/reviews/lure-fishbar) · [Photo](../images/spaces/lure-fishbar.jpg) · [Credit](https://www.postcard.inc/places/lure-fishbar-new-york-2)
 - [Grand Central Terminal](https://grandcentralterminal.com/visit/) · [Architectural Digest](https://www.architecturaldigest.com/story/grand-central-terminal-history) · [Photo](../images/spaces/grand-central.jpg) · [Credit](https://unsplash.com/photos/grand-central-terminals-expansive-interior-is-bustling-with-people-qfom_leIapg)
+- [Radiant Café & Wine Bar](https://radiant.nyc/) · [Photo](../images/spaces/radiant-waverly.jpg) · [Source](https://static.goto-where.com/83596-albums-3.jpg)
+  - I especially like the outdoor seating.
 
 ## Mill Valley
 

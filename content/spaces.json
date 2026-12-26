@@ -169,6 +169,15 @@
           "articleUrl": "https://www.architecturaldigest.com/story/grand-central-terminal-history"
         },
         {
+          "city": "New York City",
+          "name": "Radiant Café & Wine Bar",
+          "image": "images/spaces/radiant-waverly.jpg",
+          "alt": "Potted greenery frames the open doors at Radiant Café & Wine Bar on Waverly Place.",
+          "url": "https://radiant.nyc/",
+          "photoSource": "https://static.goto-where.com/83596-albums-3.jpg",
+          "fullFrame": true
+        },
+        {
           "city": "Mill Valley",
           "name": "Mill Valley Public Library",
           "image": "images/spaces/mill-valley-library.jpg",
