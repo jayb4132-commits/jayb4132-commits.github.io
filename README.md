@@ -18,7 +18,7 @@ Use `spaces.json` for the gallery, `watches.json` for the collection and wishlis
 
 ## Preview
 
-From this folder run `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/. Stop the server with Ctrl-C. Opening index.html directly may not load JSON. The Travel page uses a local SVG map projected with D3 Equal Earth from [Natural Earth boundaries](https://github.com/topojson/world-atlas). Keep its shading in sync with the visited countries in `content/travel.json`.
+From this folder run `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/. Stop the server with Ctrl-C. Opening index.html directly may not load JSON. The Travel page uses a local SVG map projected with D3 Equal Earth from [Natural Earth boundaries](https://github.com/topojson/world-atlas). US state outlines come from [US Atlas](https://github.com/topojson/us-atlas). Keep its shading in sync with the visited states and countries in `content/travel.json`.
 
 ## Publishing
 

@@ -1,75 +1,88 @@
 # Places I've Been
 
-## US states
+## Africa
 
-- Alaska
-- Arizona
-- California
-- Colorado
-- Connecticut
-- Florida
-- Georgia
-- Hawaii
-- Illinois
-- Kentucky
-- Louisiana
-- Maine
-- Maryland
-- Massachusetts
-- Missouri
-- Montana
-- Nevada
-- New Hampshire
-- New Jersey
-- New Mexico
-- New York
-- North Carolina
-- Ohio
-- Pennsylvania
-- Rhode Island
-- South Carolina
-- Tennessee
-- Texas
-- Utah
-- Vermont
-- Virginia
-- Washington
-- Wyoming
+- Egypt
+- Ghana
 
-## Other countries and territories
+## Asia
 
-- Australia
+- Hong Kong
+- India
+- Thailand
+- United Arab Emirates
+
+## Europe
+
 - Austria
-- Bahamas
 - Belgium
-- Canada
-- Colombia
-- Costa Rica
 - Croatia
 - Czechia
 - Denmark
-- Dominican Republic
-- Egypt
 - France
 - Germany
-- Ghana
-- Hong Kong
 - Hungary
-- India
 - Ireland
 - Italy
-- Mexico
-- New Zealand
 - Norway
-- Peru
 - Portugal
-- Puerto Rico
 - Russia
 - Spain
-- St. Barts
-- Thailand
-- Turks and Caicos
-- United Arab Emirates
 - United Kingdom
-- US Virgin Islands
 - Vatican City
+
+## North America
+
+- Bahamas
+- Canada
+- Costa Rica
+- Dominican Republic
+- Mexico
+- Puerto Rico
+- St. Barts
+- Turks and Caicos
+- United States
+  - Alaska
+  - Arizona
+  - California
+  - Colorado
+  - Connecticut
+  - Florida
+  - Georgia
+  - Hawaii
+  - Illinois
+  - Kentucky
+  - Louisiana
+  - Maine
+  - Maryland
+  - Massachusetts
+  - Missouri
+  - Montana
+  - Nevada
+  - New Hampshire
+  - New Jersey
+  - New Mexico
+  - New York
+  - North Carolina
+  - Ohio
+  - Pennsylvania
+  - Rhode Island
+  - South Carolina
+  - Tennessee
+  - Texas
+  - Utah
+  - Vermont
+  - Virginia
+  - Washington
+  - Wyoming
+- US Virgin Islands
+
+## Oceania
+
+- Australia
+- New Zealand
+
+## South America
+
+- Colombia
+- Peru

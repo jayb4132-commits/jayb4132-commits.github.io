@@ -37,7 +37,11 @@ p { margin: 0 0 1.2em; }
 .stat strong { display: block; font-size: 1.5rem; font-weight: normal; line-height: 1.2; }
 .stat span { color: var(--muted); font-size: 0.85rem; }
 @media (max-width: 640px) { .header-inner { padding: 19px 22px; display: block; } nav { margin-top: 14px; gap: 6px 16px; } main { padding: 42px 22px 72px; } h1 { margin-bottom: 32px; } }
-details { border-bottom: 1px solid var(--line); padding: 10px 0; }
+.continent { display: grid; grid-template-columns: 175px 1fr; gap: 12px; padding: 19px 0; border-top: 1px solid var(--line); font-size: 16px; }
+.continent h3 { font-size: 17px; line-height: 1.6; font-weight: 550; }
+.continent p { margin: 0; color: var(--muted); }
+.continent details { margin-top: 8px; color: var(--accent); }
+@media (max-width: 640px) { .continent { grid-template-columns: 1fr; gap: 4px; } }
 summary { cursor: pointer; }
 details ul { margin: 12px 0; padding: 0; list-style: none; columns: 185px 3; font-size: 16px; }
 details li { break-inside: avoid; }

@@ -87,11 +87,14 @@ function renderTravel(data) {
     const rows = data.destinations || [];
     if (!rows.length) return;
     const states = rows.filter(row => row.country === "United States");
-    const international = rows.filter(row => row.country !== "United States");
     const section = el("section", "", "section");
     section.append(el("h2", "Places I've Been"));
     const stats = el("div", "", "stats");
-    const groups = [[states, "US states"], [international, "Other countries and territories"]];
+    const continents = new Map();
+    for (const row of rows) {
+        if (!continents.has(row.continent)) continents.set(row.continent, new Set());
+        continents.get(row.continent).add(row.country);
+    }
     const counts = [[states.length, "US states"], [countUnique(rows, "country"), "Countries & territories"], [countUnique(rows, "continent"), "Continents"]];
     for (const [value, label] of counts) {
         const stat = el("div", "", "stat");
@@ -100,16 +103,24 @@ function renderTravel(data) {
     }
     const world = el("img", "", "travel-world");
     world.src = "images/world.svg";
-    world.alt = "World map with visited countries and territories shaded in green. Full lists below.";
+    world.alt = "Visited countries, territories and US states are shaded green. Lists by continent follow.";
     world.width = 1000;
     world.height = 455;
     section.append(stats, world);
-    for (const [places, label] of groups) {
-        const group = el("details");
-        group.append(el("summary", label + " (" + places.length + ")"));
-        const list = el("ul");
-        for (const row of places) list.append(el("li", row.name));
-        group.append(list);
+    for (const continent of [...continents.keys()].sort()) {
+        const group = el("section", "", "continent");
+        const countries = [...continents.get(continent)].sort((a, b) => a.localeCompare(b, "en"));
+        const content = el("div");
+        content.append(el("p", countries.join(", ")));
+        if (countries.includes("United States")) {
+            const details = el("details");
+            details.append(el("summary", "US states (" + states.length + ")"));
+            const list = el("ul");
+            for (const state of states) list.append(el("li", state.name));
+            details.append(list);
+            content.append(details);
+        }
+        group.append(el("h3", continent), content);
         section.append(group);
     }
     main.append(section);
