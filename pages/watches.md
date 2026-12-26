@@ -4,22 +4,22 @@
 
 - [Omega Seamaster Diver 300M](https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21090422001001) - No Time to Die 007 Edition on a titanium mesh bracelet
 
-  I bought this for myself to celebrate my 30th birthday. I love everything about this watch, and what it represents gives it a special place in my heart.
+  I bought myself this Seamaster for my 30th birthday.
 - [Seiko SARB033](https://www.shoppinginjapan.net/seiko-sarb033)
 
-  My first mechanical watch. I’ve worn it for just about every big moment in my adult life. It’s a classic and goes with anything.
+  My first mechanical watch. I’ve worn it for nearly every milestone in my adult life. It goes with anything.
 - [Casio A1000](https://www.casio.com/europe/watches/casio/product.A1000D-7/) - Module 3479 on a stainless steel bracelet. A1000D-7 shown.
 
-  I’ve put a lot of miles on this one. It’s the perfect travel watch. The metal bracelet adds a touch of elegance.
+  My go-to for travel. The steel bracelet dresses it up.
 - [Casio F-91W](https://www.casio.com/us/watches/casio/product.F-91W-1/)
 
-  I wore this a lot when I was younger. It’s the most functional watch I own. I think it’s underrated for how smart and sporty it looks.
+  I grew up wearing this Casio. It’s still the most practical watch I own.
 
 ## Watches on my wishlist
 
-- [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I love tool watches that are equally sporty and elegant, and this one just does it for me. The Oyster bracelet and the blue on the bezel are captivating.
-- [Jaeger-LeCoultre Polaris Geographic](https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640) - I love how you can cycle through 24 cities with the turn of a crown and watch the second time zone adjust accordingly. The layered lacquer dial is executed perfectly. This watch somehow does a lot without being overdone. This watch makes me want to go on an adventure. [Compare the blue dial](https://professionalwatches.com/introducing-the-polaris-geographic-wt/)
-- [Zenith Chronomaster Original](https://www.zenith-watches.com/en_us/product/chronomaster-original-03-3200-3600-69-c902) - A legendary movement and my favorite chronograph. Stunning in person. I can’t decide between black, white, or even the silver dial on older models. [Compare the silver dial](https://www.chrono24.com/zenith/-zenith-032150400--36000vph---961717--id48509453.htm)
+- [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I like my tool watches sporty and elegant. For me, it’s the Oyster bracelet and that flash of blue on the bezel.
+- [Jaeger-LeCoultre Polaris Geographic](https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640) - A turn of the crown cycles through 24 cities and sets the second time zone. I love the depth of the layered lacquer dial. This watch makes me want to go on an adventure. [Compare the blue dial](https://professionalwatches.com/introducing-the-polaris-geographic-wt/)
+- [Zenith Chronomaster Original](https://www.zenith-watches.com/en_us/product/chronomaster-original-03-3200-3600-69-c902) - My favorite chronograph, powered by the El Primero. I’m torn between black, white and the silver of the older dials. [Compare the silver dial](https://www.chrono24.com/zenith/-zenith-032150400--36000vph---961717--id48509453.htm)
 
 ## Photo sources
 
