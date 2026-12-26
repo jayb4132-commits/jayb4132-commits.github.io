@@ -90,14 +90,14 @@ function travelGlobe(fallback) {
         e.preventDefault(); rotate(e.key);
       }
     };
-    for (const [text,label,key] of [["←","Rotate west","ArrowLeft"],["Reset","Reset globe","Home"],["→","Rotate east","ArrowRight"]]) {
+    for (const [text,label,key] of [["←","Rotate west","ArrowLeft"],["→","Rotate east","ArrowRight"]]) {
       const btn = el("button",text);
       btn.setAttribute("aria-label",label);
       btn.onclick=()=>rotate(key);
       controls.append(btn);
     }
     draw();
-    panel.replaceChildren(sphere,el("p","Drag to spin · Green marks the places I’ve been"),controls);
+    panel.replaceChildren(sphere,controls);
   };
   atlas.src = "images/atlas.png";
   return panel;

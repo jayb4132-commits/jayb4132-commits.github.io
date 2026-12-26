@@ -5,11 +5,11 @@ A lightweight, file-driven personal notebook. The site loads page content from J
 ## Pages
 
 - [Home](pages/home.md)
-- [Spaces and Places](pages/spaces.md)
-- [Watches](pages/watches.md)
-- [Travel](pages/travel.md)
 - [Ideas](pages/ideas.md)
+- [Spaces and Places](pages/spaces.md)
 - [Music](pages/music.md)
+- [Travel](pages/travel.md)
+- [Watches](pages/watches.md)
 
 The site reads JSON from `content/`. Update the corresponding Markdown copy in `pages/` when the published content changes. Keep local editorial notes in `context/`.
 

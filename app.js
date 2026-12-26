@@ -1,4 +1,4 @@
-const pages = ["home", "spaces", "watches", "travel", "ideas", "music"];
+const pages = ["home", "ideas", "spaces", "music", "travel", "watches"];
 const main = document.getElementById("content");
 let routeId = 0;
 function el(tag, text = "", className = "") { const node = document.createElement(tag); if (text) node.textContent = text; if (className) node.className = className; return node; }
@@ -84,31 +84,22 @@ function placesGallery(items) {
 }
 function renderSections(sections) { (sections || []).forEach(s => { const items = Array.isArray(s.entries) ? s.entries : []; if (!items.length) return; const section = el("section", "", "section"); if (s.title) section.append(el("h2", s.title)); if (s.layout === "ideas") { section.classList.add("ideas"); section.append(ideaEntries(items)); } else if (s.layout === "places") { section.append(placesGallery(items)); } else if (items.every(item => item.image)) { section.append(watchGrid(items)); } else if (s.groupBy === "city") { const groups = new Map(); items.forEach(item => { const city = item.city || "Other"; if (!groups.has(city)) groups.set(city, []); groups.get(city).push(item); }); groups.forEach((group, city) => { section.append(el("h3", city), entriesList(group, true)); }); } else { section.append(entriesList(items)); } main.append(section); }); }
 
-function countUnique(rows, key) { return new Set(rows.map(row => typeof row[key] === "string" ? row[key].trim().toLocaleLowerCase() : "").filter(Boolean)).size; }
 function renderTravel(data) {
     const rows = data.destinations || [];
     if (!rows.length) return;
     const states = rows.filter(row => row.country === "United States");
     const section = el("section", "", "section");
-    section.append(el("h2", "Places I've Been"));
-    const stats = el("div", "", "stats");
     const continents = new Map();
     for (const row of rows) {
         if (!continents.has(row.continent)) continents.set(row.continent, new Set());
         continents.get(row.continent).add(row.country);
-    }
-    const counts = [[states.length, "US states"], [countUnique(rows, "country"), "Countries & territories"], [countUnique(rows, "continent"), "Continents"]];
-    for (const [value, label] of counts) {
-        const stat = el("div", "", "stat");
-        stat.append(el("strong", String(value)), el("span", label));
-        stats.append(stat);
     }
     const world = el("img", "", "travel-world");
     world.src = "images/world.svg?v=cambodia";
     world.alt = "Visited countries, territories and US states are shaded green. Lists by continent follow.";
     world.width = 1000;
     world.height = 455;
-    section.append(stats, travelGlobe(world));
+    section.append(travelGlobe(world));
     for (const continent of [...continents.keys()].sort()) {
         const group = el("section", "", "continent");
         const countries = [...continents.get(continent)].sort((a, b) => a.localeCompare(b, "en"));
@@ -232,11 +223,10 @@ function renderHome(data) {
         <div class="paper preview" inert></div>
         <div class="lid">
           <button class="cover" aria-label="Open notebook">
-            <span class="foil">Just Jay</span>
-            <img src="images/sunrise.svg" alt="">
+            <span class="foil"></span>
             <span class="strap"></span>
           </button>
-          <div class="paper contents" inert><h2>Contents</h2></div>
+          <div class="paper contents" inert><h2></h2></div>
         </div>
       </div>
       <div class="book-controls"></div>
@@ -260,8 +250,8 @@ function renderHome(data) {
     if (name) b.setAttribute("aria-label", name);
     return b;
   }
-  contents.append(el("p", data.intro));
-  book.prepend(el("p", data.intro, "mobile-intro"));
+  cover.querySelector(".foil").textContent = data.title;
+  contents.querySelector("h2").textContent = data.indexTitle;
   titles.forEach((title, i) => {
     const tab = button(title, () => show(i));
     tab.append(el("span", "0" + (i + 1)));
@@ -272,33 +262,46 @@ function renderHome(data) {
     const link = el("a", "", "peek " + key + "-peek");
     link.href = "#" + key;
     link.setAttribute("aria-label", "Visit " + titles[i]);
-    link.append(el("span", "0" + (i+1) + " / 0" + sections.length, "folio"), el("h2", titles[i]));
+    link.append(el("h2", titles[i]));
     const sample = el("div", "", "sample");
     link.append(sample, el("span", "Visit page ↗", "visit"));
     preview.replaceChildren(link);
     function populate(d) {
       if (!link.isConnected) return;
       const entries = d.sections?.[0]?.entries;
-      const photo = (src, alt) => {
+      function photo(src, alt, caption) {
         const img = new Image();
         img.src = src;
         img.alt = alt;
-        sample.append(img);
-      };
+        const figure = el("figure");
+        figure.append(img);
+        if (caption) figure.append(el("figcaption", caption));
+        sample.append(figure);
+      }
       if (key === "spaces") {
-        const place = entries.find(x => x.name === "Alberto’s Lounge") || entries[0];
-        photo(place.image, place.alt);
-        sample.append(el("p", place.name + ", " + place.city.split(",")[0]));
+        const locations = ["Sydney", "New York City", "Houston", "Lake Tahoe"];
+        for (const city of locations) {
+          const place = entries.find(x => x.city.startsWith(city) && (city !== "Houston" || x.name.startsWith("Goode Co.")));
+          if (place) photo(place.image, place.alt, city);
+        }
       } else if (key === "watches") {
-        photo(entries[0].image, entries[0].name);
-        sample.append(el("p", entries[0].note));
+        const watches = d.sections.flatMap(s => s.entries);
+        for (const brand of ["Omega", "Rolex", "Casio", "Zenith"]) {
+          const item = watches.find(w => w.name.startsWith(brand));
+          if (item) photo(item.image, item.name, brand);
+        }
       } else if (key === "travel") {
-        photo("images/world.svg?v=cambodia", "Map of places I’ve been");
-        sample.append(el("p", countUnique(d.destinations, "country") + " countries and territories"));
+        photo("images/world.svg?v=cambodia", "World map");
+        const places = ["Peru", "Croatia", "Cambodia", "Ghana", "Australia", "Norway"];
+        sample.append(el("p", places.filter(name => d.destinations.some(d => d.country === name)).join(" · ")));
       } else if (key === "music") {
         for (const item of d.playlists) sample.append(el("p", item.name));
       } else {
-        sample.append(el("blockquote", "“" + entries[0].quote + "”"), el("p", entries[0].title));
+        for (const item of entries.slice(0, 2)) {
+          const quote = el("blockquote", "“" + item.quote + "”");
+          quote.append(el("cite", item.title));
+          sample.append(quote);
+        }
       }
     }
     if (cache.has(key)) populate(cache.get(key));
@@ -346,7 +349,6 @@ function renderHome(data) {
     preview.inert = !open;
     controls.replaceChildren();
     if (!open) {
-      controls.append(button("Open notebook  →", () => show(0)));
       if (wasOpen) cover.focus({preventScroll:true});
       return;
     }

@@ -1,4 +1,4 @@
-# Places I've Been
+# Travel
 
 ## Africa
 

@@ -1,3 +1,9 @@
-# Jay
+# Just Jay
 
-This is a notebook of my interests.
+## Travel to
+
+- Ideas
+- Spaces and Places
+- Music
+- Travel
+- Watches

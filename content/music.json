@@ -1,8 +1,17 @@
 {
   "title": "Music",
   "playlists": [
-    {"name": "Big Chill", "id": "5J3qSfDVdWaylLeW6vcwet"},
-    {"name": "Mi Casa es Su Casa", "id": "6mjp4DWk72wbigmiDNmIZP"},
-    {"name": "Hodge Podge", "id": "4gtXcjXBB2V6E7ANNUBjjp"}
+    {
+      "name": "Mi Casa es Su Casa",
+      "id": "6mjp4DWk72wbigmiDNmIZP"
+    },
+    {
+      "name": "Hodge Podge",
+      "id": "4gtXcjXBB2V6E7ANNUBjjp"
+    },
+    {
+      "name": "Big Chill",
+      "id": "5J3qSfDVdWaylLeW6vcwet"
+    }
   ]
 }
