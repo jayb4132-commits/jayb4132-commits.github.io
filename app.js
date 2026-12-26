@@ -44,8 +44,8 @@ function placesGallery(items) {
   function placeLink(item, title) {
     const link = safeLink(title, item.url);
     link.className = "place-name";
-    link.title = item.publication;
-    link.setAttribute("aria-label", title + " (" + item.publication + ")");
+    link.title = "Official website";
+    link.setAttribute("aria-label", title + " website");
     return link;
   }
   for (const [city, places] of groups) {
@@ -56,6 +56,7 @@ function placesGallery(items) {
       const figure = el("figure");
       if (item.image) {
         const button = el("button", "", "place-photo");
+        if (item.fullFrame) button.classList.add("full-frame");
         button.setAttribute("aria-label", "Enlarge photo of " + item.name);
         const img = el("img");
         img.alt = item.alt;
@@ -65,14 +66,14 @@ function placesGallery(items) {
         button.addEventListener("click", () => {
           full.src = img.src;
           full.alt = img.alt;
-          caption.replaceChildren(placeLink(item, item.name + ", " + city), safeLink(item.credit, item.photoSource));
+          caption.replaceChildren(placeLink(item, item.name + ", " + city), safeLink("Photo by " + item.credit, item.photoSource));
           preview.showModal();
         });
         figure.append(button);
       }
       const label = el("figcaption", "", "photo-caption");
       label.append(placeLink(item, item.name));
-      if (item.credit) label.append(safeLink(item.credit, item.photoSource));
+      if (item.articleUrl) label.append(safeLink(item.publication, item.articleUrl));
       figure.append(label);
       group.append(figure);
     }
@@ -154,6 +155,6 @@ function ideaList(items) {
   }
   return list;
 }
-async function route() { const key = location.hash.slice(1).toLowerCase(); if (key === "content") return; const page = key === "philosophy" ? "ideas" : pages.includes(key) ? key : "home"; const id = ++routeId; main.replaceChildren(el("p", "Loading…")); document.querySelectorAll('nav[aria-label="Main navigation"] a').forEach(a => { if (a.getAttribute("href") === "#" + page) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }); try { const response = await fetch("content/" + page + ".json", { cache: "no-store" }); if (!response.ok) throw new Error("Content unavailable"); const data = await response.json(); if (id !== routeId) return; main.replaceChildren(); main.append(el("h1", data.title || page)); document.title = (data.title || page) + " | Just Jay"; if (page === "home") renderHome(data); if (page === "travel") renderTravel(data); renderSections(data.sections); } catch (_) { if (id === routeId) main.replaceChildren(el("p", "Could not load this page. Please try again.")); } }
+async function route() { const key = location.hash.slice(1).toLowerCase(); if (key === "content") return; const page = key === "philosophy" ? "ideas" : pages.includes(key) ? key : "home"; const id = ++routeId; main.replaceChildren(el("p", "Loading…")); document.querySelectorAll('nav[aria-label="Main navigation"] a').forEach(a => { if (a.getAttribute("href") === "#" + page) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }); try { const response = await fetch("content/" + page + ".json", { cache: "no-store" }); if (!response.ok) throw new Error("Content unavailable"); const data = await response.json(); if (id !== routeId) return; main.replaceChildren(); main.append(el("h1", data.title || page)); document.title = (data.title || page) + " | Just Jay"; if (page === "home") renderHome(data); if (page === "spaces" && data.intro) main.append(el("p", data.intro, "spaces-intro")); if (page === "travel") renderTravel(data); renderSections(data.sections); } catch (_) { if (id === routeId) main.replaceChildren(el("p", "Could not load this page. Please try again.")); } }
 window.addEventListener("hashchange", route);
 route();

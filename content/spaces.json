@@ -1,5 +1,6 @@
 {
   "title": "Spaces and Places",
+  "intro": "Places that hold a special place in my heart",
   "sections": [
     {
       "groupBy": "city",
@@ -12,7 +13,8 @@
           "photoSource": "https://www.tripadvisor.com/Restaurant_Review-g56003-d470196-Reviews-Lupe_Tortilla_Mexican_Restaurant-Houston_Texas.html",
           "credit": "Tripadvisor",
           "publication": "FSR",
-          "url": "https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/"
+          "url": "https://tex-mex.com/locations/",
+          "articleUrl": "https://www.fsrmagazine.com/feature/lupe-tortilla-finds-success-its-own-pace/"
         },
         {
           "city": "Houston",
@@ -22,17 +24,19 @@
           "photoSource": "https://happeningnext.com/event/central-market-concert-series-houston-eid3a0928rdj8",
           "credit": "HappeningNext",
           "publication": "Houston Press",
-          "url": "https://www.houstonpress.com/restaurants/central-market-houstons-10million-renovation-2017-9448097/"
+          "url": "https://www.centralmarket.com/",
+          "articleUrl": "https://www.houstonpress.com/restaurants/central-market-houstons-10million-renovation-2017-9448097/"
         },
         {
           "city": "Houston",
           "name": "Agnes and Sherman",
-          "image": "images/spaces/agnes-and-sherman.webp",
-          "alt": "Red leather booths and globe lights against golden yellow walls",
+          "image": "images/spaces/agnes-and-sherman-dining-room.jpg",
+          "alt": "Red booths line the sunlit yellow dining room beyond a checkerboard counter",
           "photoSource": "https://www.agnesandsherman.com/privatedining",
           "credit": "Agnes and Sherman",
           "publication": "Houston Chronicle",
-          "url": "https://www.houstonchronicle.com/food-restaurants/reviews/article/agnes-sherman-restaurant-review-21291222.php"
+          "url": "https://www.agnesandsherman.com/",
+          "articleUrl": "https://www.houstonchronicle.com/food-restaurants/reviews/article/agnes-sherman-restaurant-review-21291222.php"
         },
         {
           "city": "Houston",
@@ -42,7 +46,8 @@
           "photoSource": "https://houston.culturemap.com/news/restaurants-bars/five-new-restaurants-houston/",
           "credit": "CultureMap Houston",
           "publication": "CultureMap Houston",
-          "url": "https://houston.culturemap.com/news/restaurants-bars/goodeco-kitchen-cantina-river-oaks/"
+          "url": "https://kitchenandcantina.com/locations/river-oaks/",
+          "articleUrl": "https://houston.culturemap.com/news/restaurants-bars/goodeco-kitchen-cantina-river-oaks/"
         },
         {
           "city": "Houston",
@@ -52,7 +57,8 @@
           "credit": "Local Foods",
           "photoSource": "https://www.localfoodstexas.com/gallery/rice-village/",
           "publication": "The Infatuation",
-          "url": "https://www.theinfatuation.com/houston/reviews/local-foods-rice-village"
+          "url": "https://www.localfoodstexas.com/location/local-foods-rice-village/",
+          "articleUrl": "https://www.theinfatuation.com/houston/reviews/local-foods-rice-village"
         },
         {
           "city": "Houston",
@@ -62,7 +68,8 @@
           "credit": "Texas Style and Substance",
           "photoSource": "https://texasstyleandsubstance.blogspot.com/2012/08/houston-tinys-no-5.html",
           "publication": "The Infatuation",
-          "url": "https://www.theinfatuation.com/houston/reviews/tinys-no-5"
+          "url": "https://tinyboxwoods.com/location/tinys-no-5/",
+          "articleUrl": "https://www.theinfatuation.com/houston/reviews/tinys-no-5"
         },
         {
           "city": "Houston",
@@ -72,7 +79,8 @@
           "photoSource": "https://www.chron.com/entertainment/restaurants-bars/article/Anvil-named-one-of-world-s-best-bars-12220329.php",
           "credit": "Chron",
           "publication": "Condé Nast Traveler",
-          "url": "https://www.cntraveler.com/bars/houston/anvil-bar-and-refuge"
+          "url": "https://www.anvilhouston.com/",
+          "articleUrl": "https://www.cntraveler.com/bars/houston/anvil-bar-and-refuge"
         },
         {
           "city": "Austin",
@@ -82,7 +90,8 @@
           "photoSource": "https://mattselrancho.com/menu/",
           "credit": "Matt’s El Rancho",
           "publication": "Foodways Texas",
-          "url": "https://www.foodwaystexas.org/oral-history-1/matts-el-rancho"
+          "url": "https://mattselrancho.com/",
+          "articleUrl": "https://www.foodwaystexas.org/oral-history-1/matts-el-rancho"
         },
         {
           "city": "Cambridge, MA",
@@ -92,7 +101,8 @@
           "photoSource": "https://www.opentable.com/r/park-restaurant-and-bar-cambridge",
           "credit": "OpenTable",
           "publication": "Boston.com",
-          "url": "https://www.boston.com/news/restaurants/2022/04/01/cambridge-mainstay-grafton-street-returns-from-hiatus-at-new-location/"
+          "url": "https://www.graftonstreetcambridge.com/",
+          "articleUrl": "https://www.boston.com/news/restaurants/2022/04/01/cambridge-mainstay-grafton-street-returns-from-hiatus-at-new-location/"
         },
         {
           "city": "New York City",
@@ -102,7 +112,8 @@
           "photoSource": "https://www.boxerbrand.com/blog/famous-maitre-d-opens-nyc-hot-spot/",
           "credit": "Boxerbrand",
           "publication": "The New Yorker",
-          "url": "https://www.newyorker.com/culture/the-food-scene/the-eternal-question-of-food-versus-service"
+          "url": "https://www.cecchis.nyc/",
+          "articleUrl": "https://www.newyorker.com/culture/the-food-scene/the-eternal-question-of-food-versus-service"
         },
         {
           "city": "New York City",
@@ -111,8 +122,9 @@
           "alt": "The coffee counter and stools inside BUDDY BUDDY at 340 Bowery",
           "photoSource": "https://us.buddybuddy.co/pages/new-york",
           "credit": "BUDDY BUDDY",
-          "publication": "BUDDY BUDDY",
-          "url": "https://us.buddybuddy.co/pages/new-york"
+          "publication": "EV Grieve",
+          "url": "https://us.buddybuddy.co/pages/new-york",
+          "articleUrl": "https://evgrieve.com/2025/10/a-brussels-based-nut-butter-coffee-bar.html"
         },
         {
           "city": "New York City",
@@ -122,7 +134,8 @@
           "photoSource": "https://www.postcard.inc/places/lure-fishbar-new-york-2",
           "credit": "Postcard",
           "publication": "The Infatuation",
-          "url": "https://www.theinfatuation.com/new-york/reviews/lure-fishbar"
+          "url": "https://www.lurefishbar.com/",
+          "articleUrl": "https://www.theinfatuation.com/new-york/reviews/lure-fishbar"
         },
         {
           "city": "New York City",
@@ -132,7 +145,8 @@
           "photoSource": "https://unsplash.com/photos/grand-central-terminals-expansive-interior-is-bustling-with-people-qfom_leIapg",
           "credit": "Unsplash",
           "publication": "Architectural Digest",
-          "url": "https://www.architecturaldigest.com/story/grand-central-terminal-history"
+          "url": "https://grandcentralterminal.com/visit/",
+          "articleUrl": "https://www.architecturaldigest.com/story/grand-central-terminal-history"
         },
         {
           "city": "Mill Valley",
@@ -141,8 +155,9 @@
           "alt": "Redwoods beside the library’s tall windows and outdoor staircase",
           "photoSource": "https://www.millvalleyrecreation.gov/352/Library-of-Things",
           "credit": "City of Mill Valley",
-          "publication": "Mill Valley Public Library",
-          "url": "https://www.millvalleylibrary.gov/302/About"
+          "publication": "Secret San Francisco",
+          "url": "https://www.millvalleylibrary.gov/",
+          "articleUrl": "https://secretsanfrancisco.com/mill-valley-public-library-redwood-grove-day-trip/"
         },
         {
           "city": "San Francisco",
@@ -152,18 +167,34 @@
           "photoSource": "https://www.sfgate.com/places/article/the-page-SF-dive-bar-hosts-80-year-olds-wednesday-15056764.php",
           "credit": "SFGATE",
           "publication": "SFGATE",
-          "url": "https://www.sfgate.com/food/article/the-page-san-francisco-dive-bar-18362731.php"
+          "url": "https://www.thepagebar.com/",
+          "articleUrl": "https://www.sfgate.com/food/article/the-page-san-francisco-dive-bar-18362731.php"
         },
         {
           "city": "Lake Tahoe",
           "name": "Gar Woods Grill & Pier",
-          "image": "images/spaces/gar-woods.jpg",
-          "alt": "A sunset view over Lake Tahoe from the balcony above striped umbrellas",
-          "credit": "Gar Woods",
-          "photoSource": "https://www.garwoods.com/banquets.html",
+          "image": "images/spaces/gar-woods-dock.webp",
+          "alt": "The lights of Gar Woods at dusk seen from the wooden dock on Lake Tahoe",
+          "credit": "Tahoe Unveiled",
+          "photoSource": "https://www.tahoeunveiled.com/vendor/gar-woods",
           "panorama": true,
           "publication": "Tahoe Magazine",
-          "url": "https://www.tahoemagazine.com/history-of-the-wet-woody/"
+          "url": "https://www.garwoods.com/",
+          "fullFrame": true,
+          "articleUrl": "https://www.tahoemagazine.com/history-of-the-wet-woody/"
+        },
+        {
+          "city": "Washington, DC",
+          "name": "Farmers Fishers Bakers",
+          "image": "images/spaces/farmers-fishers-bakers.jpg",
+          "alt": "Flower boxes and tables along the covered patio at the Georgetown waterfront",
+          "credit": "Founding Farmers",
+          "photoSource": "https://www.wearefoundingfarmers.com/location/founding-farmers-fishers-bakers/",
+          "publication": "Eater DC",
+          "url": "https://www.wearefoundingfarmers.com/location/founding-farmers-fishers-bakers/",
+          "panorama": true,
+          "fullFrame": true,
+          "articleUrl": "https://dc.eater.com/2012/12/3/6513297/the-early-word-on-farmers-fishers-bakers-in-georgetown"
         }
       ],
       "layout": "places"
