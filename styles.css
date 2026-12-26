@@ -218,7 +218,7 @@ main.home { max-width:none; padding:0; overflow:clip; }
 .contents button span { font:600 3.6cqw var(--display); letter-spacing:.1em; }
 .contents button:is(:hover,[aria-pressed=true]) { color:var(--accent); }
 /* A printed menu inside the right-hand page. */
-.preview { outline:none; }
+.paper.preview, .paper.leaf-face, .paper.previous { text-decoration:none; touch-action:pan-y pinch-zoom; }
 .paper:has(> .peek) { padding:5.5%; background:linear-gradient(90deg,#5b361e40,transparent 10%),var(--grain),#f5e2bb; }
 .peek {
   --print:#25483b; --rule:#996333;

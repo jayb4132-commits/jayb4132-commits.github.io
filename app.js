@@ -265,7 +265,7 @@ function renderHome(data) {
   main.innerHTML = `
     <section class="notebook" aria-label="Notebook" tabindex="-1">
       <div class="volume">
-        <div class="paper preview" inert></div>
+        <a class="paper preview" inert></a>
         <div class="lid">
           <button class="cover" aria-label="Open notebook">
             <span class="foil"></span>
@@ -281,7 +281,6 @@ function renderHome(data) {
   const cover = book.querySelector(".cover");
   const contents = book.querySelector(".contents");
   const preview = book.querySelector(".preview");
-  preview.tabIndex = -1;
   const sections = pages.slice(1);
   const titles = sections.map(key => menu.querySelector('[href="#' + key + '"]').textContent);
   const mobile = matchMedia("(max-width: 760px)");
@@ -304,6 +303,8 @@ function renderHome(data) {
   });
   function renderPreview(i) {
     const key = sections[i];
+    preview.href = "#" + key;
+    preview.setAttribute("aria-label", titles[i]);
     const sheet = el("div", "", "peek " + key + "-peek");
     const heading = el("h2", titles[i]);
     const index = el("div", "", "chapter-index");
@@ -372,12 +373,6 @@ function renderHome(data) {
   function flip(step) {
     show((position + step + sections.length) % sections.length);
   }
-  preview.onclick = e => {
-    const rect = preview.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width;
-    if (x < .18) flip(-1);
-    else if (x > .82) flip(1);
-  };
   const sync = () => { contents.inert = position < 0 || mobile.matches; };
   new ResizeObserver(sync).observe(book);
   book.addEventListener("keydown", e => {
