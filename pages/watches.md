@@ -2,7 +2,7 @@
 
 ## Watches I own
 
-- [Omega Seamaster Diver 300M](https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21090422001001) - No Time to Die 007 Edition on a titanium mesh bracelet
+- [Omega Seamaster Diver 300M](https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21090422001001)
 
   Love at first sight. A gift to myself for my 30th.
 - [Seiko SARB033](https://www.shoppinginjapan.net/seiko-sarb033)

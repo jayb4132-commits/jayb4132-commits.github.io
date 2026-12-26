@@ -9,16 +9,31 @@ function watchGrid(items) {
   const list = el("ul", "", "watch-grid");
   for (const item of items) {
     const li = el("li");
-    const link = safeLink("", item.url);
-    const frame = el("span", "", "watch-photo");
-    const photo = el("img");
+    const frame = el("button", "", "watch-photo");
+    const photo = new Image();
     photo.src = item.image;
     photo.alt = "";
-    frame.append(photo);
-    link.append(frame, el("span", item.name));
-    li.append(link);
-    if (item.note) li.append(el("p", item.note, "watch-note"));
-    if (item.detail) li.append(el("p", item.detail, item.note ? "watch-spec" : "meta"));
+    const note = el("span", "", "watch-glass");
+    note.id = "note-" + headingKey(item.name);
+    if (item.note) note.append(el("span", item.note));
+    if (item.detail) note.append(el("span", item.detail, item.note ? "watch-spec" : ""));
+    frame.setAttribute("aria-label", "Notes on " + item.name);
+    frame.setAttribute("aria-controls", note.id);
+    frame.append(photo, note);
+    const reveal = open => {
+      frame.setAttribute("aria-expanded", String(open));
+      note.setAttribute("aria-hidden", String(!open));
+    };
+    reveal(false);
+    frame.onpointerenter = e => { if (e.pointerType === "mouse" && matchMedia("(hover:hover)").matches) reveal(true); };
+    frame.onpointerleave = e => { if (e.pointerType === "mouse" && matchMedia("(hover:hover)").matches) reveal(false); };
+    frame.onfocus = () => { if (frame.matches(":focus-visible")) reveal(true); };
+    frame.onblur = () => reveal(false);
+    frame.onclick = () => reveal(frame.getAttribute("aria-expanded") !== "true");
+    frame.onkeydown = e => { if (e.key === "Escape") reveal(false); };
+    const link = safeLink(item.name, item.url);
+    link.className = "watch-name";
+    li.append(frame, link);
     if (item.otherUrl) li.append(safeLink(item.otherLabel, item.otherUrl));
     list.append(li);
   }
@@ -147,8 +162,20 @@ function ideaEntries(items) {
   }
   return list;
 }
+function headingKey(title) {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+const chapterHeadings = {
+  ideas: d => d.sections.map(section => section.title),
+  spaces: d => [...new Set(d.sections.flatMap(section => section.entries.map(entry => entry.city)))],
+  music: d => d.playlists.map(playlist => playlist.name),
+  travel: d => [...new Set(d.destinations.map(entry => entry.continent))].sort(),
+  watches: d => d.sections.map(section => section.title)
+};
+
 async function route() {
-  const key = location.hash.slice(1).toLowerCase();
+  const [key, target] = location.hash.slice(1).toLowerCase().split("/");
   if (key === "content" && main.querySelector("h1")) return;
   const page = key === "philosophy" ? "ideas" : pages.includes(key) ? key : "home";
   const id = ++routeId;
@@ -174,6 +201,17 @@ async function route() {
     if (page === "travel") renderTravel(data);
     if (page === "music") renderMusic(data);
     renderSections(data.sections);
+    if (target) {
+      const level = ["travel","spaces"].includes(page) ? "h3" : "h2";
+      const heading = [...main.querySelectorAll(level)].find(h => headingKey(h.textContent) === target);
+      if (heading) {
+        await document.fonts.ready;
+        if (id !== routeId) return;
+        heading.tabIndex = -1;
+        heading.focus({preventScroll:true});
+        heading.scrollIntoView({block:"start", behavior:"instant"});
+      }
+    }
   } catch (_) {
     if (id === routeId) main.replaceChildren(el("p", "Could not load this page. Please try again."));
   }
@@ -259,56 +297,27 @@ function renderHome(data) {
   });
   function renderPreview(i) {
     const key = sections[i];
-    const link = el("a", "", "peek " + key + "-peek");
+    const sheet = el("div", "", "peek " + key + "-peek");
+    const heading = el("h2");
+    const link = el("a", titles[i], "chapter-link");
     link.href = "#" + key;
-    link.setAttribute("aria-label", "Visit " + titles[i]);
-    link.append(el("h2", titles[i]));
-    const sample = el("div", "", "sample");
-    link.append(sample);
-    preview.replaceChildren(link);
+    heading.append(link);
+    const index = el("div", "", "chapter-index");
+    sheet.append(heading, index);
+    preview.replaceChildren(sheet);
     function populate(d) {
-      if (!link.isConnected) return;
-      const entries = d.sections?.[0]?.entries;
-      function photo(src, alt, caption) {
-        const img = new Image();
-        img.src = src;
-        img.alt = alt;
-        const figure = el("figure");
-        figure.append(img);
-        if (caption) figure.append(el("figcaption", caption));
-        sample.append(figure);
-      }
-      if (key === "spaces") {
-        const locations = ["Sydney", "New York City", "Houston", "Lake Tahoe"];
-        for (const city of locations) {
-          const place = entries.find(x => x.city.startsWith(city) && (city !== "Houston" || x.name.startsWith("Goode Co.")));
-          if (place) photo(place.image, place.alt, city);
-        }
-      } else if (key === "watches") {
-        const watches = d.sections.flatMap(s => s.entries);
-        for (const brand of ["Omega", "Rolex", "Casio", "Zenith"]) {
-          const item = watches.find(w => w.name.startsWith(brand));
-          if (item) photo(item.image, item.name, brand);
-        }
-      } else if (key === "travel") {
-        photo("images/world.svg?v=cambodia", "World map");
-        const places = ["Peru", "Croatia", "Cambodia", "Ghana", "Australia", "Norway"];
-        sample.append(el("p", places.filter(name => d.destinations.some(d => d.country === name)).join(" · ")));
-      } else if (key === "music") {
-        for (const item of d.playlists) sample.append(el("p", item.name));
-      } else {
-        for (const item of entries.slice(0, 2)) {
-          const quote = el("blockquote", "“" + item.quote + "”");
-          quote.append(el("cite", item.title));
-          sample.append(quote);
-        }
+      if (!sheet.isConnected) return;
+      for (const title of chapterHeadings[key](d)) {
+        const item = el("a", title);
+        item.href = "#" + key + "/" + headingKey(title);
+        index.append(item);
       }
     }
     if (cache.has(key)) populate(cache.get(key));
     else fetch("content/" + key + ".json").then(r => r.json()).then(d => {
       cache.set(key, d);
       populate(d);
-    }).catch(() => { sample.textContent = titles[i]; });
+    }).catch(() => { index.textContent = "Could not load sections."; });
   }
   function show(i, restore = false) {
     if (i === position && !restore) return;
@@ -358,7 +367,7 @@ function renderHome(data) {
     controls.append(button("←", () => show(i-1), i ? "Previous page" : "Back to cover"),
       button("Close notebook", () => show(-1)),
       button("→", () => show((i+1)%sections.length), "Next page"));
-    if (!restore) preview.firstChild.focus({preventScroll:true});
+    if (!restore) preview.querySelector(".chapter-link").focus({preventScroll:true});
   }
   const sync = () => { contents.inert = position < 0 || mobile.matches; };
   new ResizeObserver(sync).observe(book);
