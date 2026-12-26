@@ -19,10 +19,10 @@
         {
           "city": "Houston",
           "name": "Central Market, River Oaks",
-          "image": "images/spaces/central-market.jpg",
-          "alt": "Central Market’s glass entrance on Westheimer at dusk",
-          "photoSource": "https://happeningnext.com/event/central-market-concert-series-houston-eid3a0928rdj8",
-          "credit": "HappeningNext",
+          "image": "images/spaces/central-market-produce.jpg",
+          "alt": "A shopper passing a colorful display of fresh peppers at Central Market",
+          "photoSource": "https://www.houstonchronicle.com/food/article/Central-Market-renovation-adds-shopping-features-11147791.php",
+          "credit": "Michael Ciaglo / Houston Chronicle",
           "publication": "Houston Press",
           "url": "https://www.centralmarket.com/",
           "articleUrl": "https://www.houstonpress.com/restaurants/central-market-houstons-10million-renovation-2017-9448097/"
@@ -30,10 +30,10 @@
         {
           "city": "Houston",
           "name": "Agnes and Sherman",
-          "image": "images/spaces/agnes-and-sherman-dining-room.jpg",
-          "alt": "Red booths line the sunlit yellow dining room beyond a checkerboard counter",
-          "photoSource": "https://www.agnesandsherman.com/privatedining",
-          "credit": "Agnes and Sherman",
+          "image": "images/spaces/agnes-and-sherman-dinner.jpg",
+          "alt": "Diners beneath warm globe lights at Agnes and Sherman",
+          "photoSource": "https://www.theinfatuation.com/houston/reviews/agnes-and-sherman",
+          "credit": "Quit Nguyễn / The Infatuation",
           "publication": "Houston Chronicle",
           "url": "https://www.agnesandsherman.com/",
           "articleUrl": "https://www.houstonchronicle.com/food-restaurants/reviews/article/agnes-sherman-restaurant-review-21291222.php"
@@ -41,10 +41,10 @@
         {
           "city": "Houston",
           "name": "Goode Co. Kitchen & Cantina, River Oaks",
-          "image": "images/spaces/goode-co-river-oaks.jpg",
-          "alt": "Sunlight falling across a leather booth beneath framed artwork and shelves of pottery",
-          "photoSource": "https://houston.culturemap.com/news/restaurants-bars/five-new-restaurants-houston/",
-          "credit": "CultureMap Houston",
+          "image": "images/spaces/goode-co-river-oaks-dining.jpg",
+          "alt": "Guests dining beneath the tree chandelier at Goode Co. in River Oaks",
+          "photoSource": "https://kitchenandcantina.com/locations/river-oaks/",
+          "credit": "Goode Co. Kitchen & Cantina",
           "publication": "CultureMap Houston",
           "url": "https://kitchenandcantina.com/locations/river-oaks/",
           "articleUrl": "https://houston.culturemap.com/news/restaurants-bars/goodeco-kitchen-cantina-river-oaks/"
@@ -96,10 +96,10 @@
         {
           "city": "Austin",
           "name": "Matt’s El Rancho",
-          "image": "images/spaces/matts-el-rancho.jpg",
-          "alt": "Wooden beams, arched doors and warmly lit tables inside Matt’s El Rancho",
-          "photoSource": "https://mattselrancho.com/menu/",
-          "credit": "Matt’s El Rancho",
+          "image": "images/spaces/matts-el-rancho-dinner.jpg",
+          "alt": "A busy evening in the dining room at Matt’s El Rancho",
+          "photoSource": "https://www.foodwaystexas.org/oral-history-1/matts-el-rancho",
+          "credit": "Foodways Texas",
           "publication": "Foodways Texas",
           "url": "https://mattselrancho.com/",
           "articleUrl": "https://www.foodwaystexas.org/oral-history-1/matts-el-rancho"
@@ -107,10 +107,10 @@
         {
           "city": "Cambridge, MA",
           "name": "Grafton Street Pub & Grill",
-          "image": "images/spaces/grafton-street.jpg",
-          "alt": "Bar stools around the island bar under exposed wooden beams",
-          "photoSource": "https://www.opentable.com/r/park-restaurant-and-bar-cambridge",
-          "credit": "OpenTable",
+          "image": "images/spaces/grafton-street-pub.jpg",
+          "alt": "Guests gathered under the wooden beams at Grafton Street Pub & Grill",
+          "photoSource": "https://graftongrouphospitality.com/",
+          "credit": "Grafton Group",
           "publication": "Boston.com",
           "url": "https://www.graftonstreetcambridge.com/",
           "articleUrl": "https://www.boston.com/news/restaurants/2022/04/01/cambridge-mainstay-grafton-street-returns-from-hiatus-at-new-location/"
@@ -129,10 +129,10 @@
         {
           "city": "New York City",
           "name": "BUDDY BUDDY, 340 Bowery",
-          "image": "images/spaces/buddy-buddy.jpg",
-          "alt": "The coffee counter and stools inside BUDDY BUDDY at 340 Bowery",
-          "photoSource": "https://us.buddybuddy.co/pages/new-york",
-          "credit": "BUDDY BUDDY",
+          "image": "images/spaces/buddy-buddy-bowery.jpg",
+          "alt": "Customers at the communal table beside the long coffee counter at BUDDY BUDDY on Bowery",
+          "photoSource": "https://www.postcard.inc/places/buddy-buddy-nut-butter-coffee-bar-new-york-BH-Ua5HRmoB",
+          "credit": "Yelp via Postcard",
           "publication": "EV Grieve",
           "url": "https://us.buddybuddy.co/pages/new-york",
           "articleUrl": "https://evgrieve.com/2025/10/a-brussels-based-nut-butter-coffee-bar.html"
@@ -206,6 +206,19 @@
           "panorama": true,
           "fullFrame": true,
           "articleUrl": "https://dc.eater.com/2012/12/3/6513297/the-early-word-on-farmers-fishers-bakers-in-georgetown"
+        },
+        {
+          "city": "Sydney, Australia",
+          "name": "Alberto’s Lounge",
+          "image": "images/spaces/albertos-lounge.webp",
+          "alt": "Guests seated along the warmly lit bar at Alberto’s Lounge in Sydney",
+          "photoSource": "https://www.broadsheet.com.au/sydney/restaurants/alberto",
+          "credit": "Broadsheet",
+          "publication": "Broadsheet",
+          "url": "https://swillhouse.com/venues/albertos-lounge/",
+          "articleUrl": "https://www.broadsheet.com.au/sydney/restaurants/alberto",
+          "panorama": true,
+          "fullFrame": true
         }
       ],
       "layout": "places"

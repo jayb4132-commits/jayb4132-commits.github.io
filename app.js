@@ -81,7 +81,7 @@ function placesGallery(items) {
   }
   return gallery;
 }
-function renderSections(sections) { (sections || []).forEach(s => { const items = Array.isArray(s.entries) ? s.entries : []; if (!items.length) return; const section = el("section", "", "section"); if (s.title) section.append(el("h2", s.title)); if (s.layout === "ideas") { section.classList.add("ideas"); section.append(ideaList(items)); } else if (s.layout === "places") { section.append(placesGallery(items)); } else if (items.every(item => item.image)) { section.append(watchGrid(items)); } else if (s.groupBy === "city") { const groups = new Map(); items.forEach(item => { const city = item.city || "Other"; if (!groups.has(city)) groups.set(city, []); groups.get(city).push(item); }); groups.forEach((group, city) => { section.append(el("h3", city), entriesList(group, true)); }); } else { section.append(entriesList(items)); } main.append(section); }); }
+function renderSections(sections) { (sections || []).forEach(s => { const items = Array.isArray(s.entries) ? s.entries : []; if (!items.length) return; const section = el("section", "", "section"); if (s.title) section.append(el("h2", s.title)); if (s.layout === "ideas") { section.classList.add("ideas"); section.append(ideaEntries(items)); } else if (s.layout === "places") { section.append(placesGallery(items)); } else if (items.every(item => item.image)) { section.append(watchGrid(items)); } else if (s.groupBy === "city") { const groups = new Map(); items.forEach(item => { const city = item.city || "Other"; if (!groups.has(city)) groups.set(city, []); groups.get(city).push(item); }); groups.forEach((group, city) => { section.append(el("h3", city), entriesList(group, true)); }); } else { section.append(entriesList(items)); } main.append(section); }); }
 function renderHome(data) { if (data.intro) main.append(el("p", data.intro, "intro")); (data.links || []).forEach(link => { const p = el("p"); p.append(safeLink(link.label, link.url)); main.append(p); }); const list = el("ul", "", "page-links"); pages.slice(1).forEach(page => { const li = el("li"); const label = page === "spaces" ? "Spaces and Places" : page[0].toUpperCase() + page.slice(1); const a = el("a", label); a.href = "#" + page; li.append(a); list.append(li); }); main.append(list); }
 function countUnique(rows, key) { return new Set(rows.map(row => typeof row[key] === "string" ? row[key].trim().toLocaleLowerCase() : "").filter(Boolean)).size; }
 function renderTravel(data) {
@@ -126,10 +126,10 @@ function renderTravel(data) {
     }
     main.append(section);
 }
-function ideaList(items) {
-  const list = el("ul");
+function ideaEntries(items) {
+  const list = el("div");
   for (const item of items) {
-    const row = el("li");
+    const row = el("article");
     const heading = el("h3");
     heading.append(item.url ? safeLink(item.title, item.url) : item.title);
     if (item.work) heading.append(el("cite", item.work));

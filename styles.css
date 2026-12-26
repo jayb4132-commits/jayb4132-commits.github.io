@@ -131,10 +131,7 @@ details li { break-inside: avoid; }
 
 .ideas { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1.5rem; }
 .ideas h2 { font-size: 1.25rem; color: var(--accent); margin: 0; font-weight: 500; }
-.ideas ul { margin: 0; padding-left: 1.15rem; }
-.ideas li { padding-left: .3rem; }
-.ideas li::marker { color: var(--accent); font-size: .8em; }
-.ideas li + li { margin-top: 1.6rem; }
+.ideas article + article { margin-top: 1.6rem; }
 .ideas h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.5; }
 .ideas cite { font-weight: 400; }
 .ideas h3 cite { display: inline-block; margin-left: .65rem; font-size: .95rem; color: var(--muted); }
