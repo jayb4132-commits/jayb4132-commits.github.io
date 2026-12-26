@@ -144,7 +144,11 @@ details li { break-inside: avoid; }
 }
 .place-city { grid-template-columns: 1fr; row-gap: 14px; }
 .place-city.wide { grid-column: 1 / -1; grid-template-columns: repeat(2,minmax(0,1fr)); }
-.place-city h3 { font-size: clamp(1.625rem, 3vw, 2.125rem); line-height: 1.15; margin-bottom: 4px; }
+.place-city h3, .section > h2:has(+ .watch-grid) {
+  font-size: clamp(1.625rem, 3vw, 2.125rem);
+  line-height: 1.15;
+}
+.place-city h3 { margin-bottom: 4px; }
 .place-city h3, .place-city figure:last-child:nth-of-type(odd) { grid-column: 1 / -1; }
 .place-city figure { margin: 0; }
 .place-photo {
