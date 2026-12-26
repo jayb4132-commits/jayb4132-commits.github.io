@@ -46,4 +46,4 @@ that hold a special place in my heart
 
 ## Sydney, Australia
 
-- [Alberto’s Lounge](https://swillhouse.com/venues/albertos-lounge/) · [Broadsheet](https://www.broadsheet.com.au/sydney/restaurants/alberto) · [Photo](../images/spaces/albertos-lounge.webp) · [Credit](https://www.broadsheet.com.au/sydney/restaurants/alberto)
+- [Alberto’s Lounge](https://swillhouse.com/venues/albertos-lounge/) · [Broadsheet](https://www.broadsheet.com.au/sydney/restaurants/alberto) · [Photo](../images/spaces/albertos-lounge-dinner.jpg) · [Credit](https://younggunofwine.com/venue/albertos-lounge/)
