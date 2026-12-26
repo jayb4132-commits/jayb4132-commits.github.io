@@ -4,7 +4,7 @@
 
 - [Omega Seamaster Diver 300M](https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21090422001001) - No Time to Die 007 Edition on a titanium mesh bracelet
 
-  I bought myself this Seamaster for my 30th birthday.
+  A gift to myself for my 30th.
 - [Seiko SARB033](https://www.shoppinginjapan.net/seiko-sarb033)
 
   My first mechanical watch. I’ve worn it for nearly every milestone in my adult life. It goes with anything.
