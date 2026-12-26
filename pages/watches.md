@@ -15,7 +15,7 @@
 
   I grew up wearing this Casio. It’s still the most practical watch I own.
 
-## Watches on my wishlist
+## Watches on my mind
 
 - [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I like tool watches that are both sporty and elegant. The polished links on the Oyster bracelet and the blue bezel pull me in.
 - [Jaeger-LeCoultre Polaris Geographic](https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640) - A turn of the crown cycles through 24 cities and sets the second time zone. I love the depth of the layered lacquer dial. This watch makes me want to go on an adventure. [Compare the blue dial](https://professionalwatches.com/introducing-the-polaris-geographic-wt/)

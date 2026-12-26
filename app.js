@@ -1,4 +1,4 @@
-const pages = ["home", "spaces", "watches", "travel", "ideas"];
+const pages = ["home", "spaces", "watches", "travel", "ideas", "music"];
 const main = document.getElementById("content");
 let routeId = 0;
 function el(tag, text = "", className = "") { const node = document.createElement(tag); if (text) node.textContent = text; if (className) node.className = className; return node; }
@@ -83,7 +83,7 @@ function placesGallery(items) {
   return gallery;
 }
 function renderSections(sections) { (sections || []).forEach(s => { const items = Array.isArray(s.entries) ? s.entries : []; if (!items.length) return; const section = el("section", "", "section"); if (s.title) section.append(el("h2", s.title)); if (s.layout === "ideas") { section.classList.add("ideas"); section.append(ideaEntries(items)); } else if (s.layout === "places") { section.append(placesGallery(items)); } else if (items.every(item => item.image)) { section.append(watchGrid(items)); } else if (s.groupBy === "city") { const groups = new Map(); items.forEach(item => { const city = item.city || "Other"; if (!groups.has(city)) groups.set(city, []); groups.get(city).push(item); }); groups.forEach((group, city) => { section.append(el("h3", city), entriesList(group, true)); }); } else { section.append(entriesList(items)); } main.append(section); }); }
-function renderHome(data) { if (data.intro) main.append(el("p", data.intro, "intro")); (data.links || []).forEach(link => { const p = el("p"); p.append(safeLink(link.label, link.url)); main.append(p); }); const list = el("ul", "", "page-links"); pages.slice(1).forEach(page => { const li = el("li"); const label = page === "spaces" ? "Spaces and Places" : page[0].toUpperCase() + page.slice(1); const a = el("a", label); a.href = "#" + page; li.append(a); list.append(li); }); main.append(list); }
+
 function countUnique(rows, key) { return new Set(rows.map(row => typeof row[key] === "string" ? row[key].trim().toLocaleLowerCase() : "").filter(Boolean)).size; }
 function renderTravel(data) {
     const rows = data.destinations || [];
@@ -108,7 +108,7 @@ function renderTravel(data) {
     world.alt = "Visited countries, territories and US states are shaded green. Lists by continent follow.";
     world.width = 1000;
     world.height = 455;
-    section.append(stats, world);
+    section.append(stats, travelGlobe(world));
     for (const continent of [...continents.keys()].sort()) {
         const group = el("section", "", "continent");
         const countries = [...continents.get(continent)].sort((a, b) => a.localeCompare(b, "en"));
@@ -156,6 +156,228 @@ function ideaEntries(items) {
   }
   return list;
 }
-async function route() { const key = location.hash.slice(1).toLowerCase(); if (key === "content") return; const page = key === "philosophy" ? "ideas" : pages.includes(key) ? key : "home"; const id = ++routeId; main.replaceChildren(el("p", "Loading…")); document.querySelectorAll('nav[aria-label="Main navigation"] a').forEach(a => { if (a.getAttribute("href") === "#" + page) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }); try { const response = await fetch("content/" + page + ".json", { cache: "no-store" }); if (!response.ok) throw new Error("Content unavailable"); const data = await response.json(); if (id !== routeId) return; main.replaceChildren(); main.append(el("h1", data.title || page)); document.title = (data.title || page) + " | Just Jay"; if (page === "home") renderHome(data); if (page === "spaces" && data.intro) main.append(el("p", data.intro, "spaces-intro")); if (page === "travel") renderTravel(data); renderSections(data.sections); } catch (_) { if (id === routeId) main.replaceChildren(el("p", "Could not load this page. Please try again.")); } }
+async function route() {
+  const key = location.hash.slice(1).toLowerCase();
+  if (key === "content" && main.querySelector("h1")) return;
+  const page = key === "philosophy" ? "ideas" : pages.includes(key) ? key : "home";
+  const id = ++routeId;
+  closeMenu();
+  window.scrollTo({top: 0, behavior: "instant"});
+  main.classList.toggle("home", page === "home");
+  document.body.classList.toggle("listening", page === "music");
+  main.replaceChildren(el("p", "Loading…"));
+  for (const link of menu.querySelectorAll("a")) {
+    if (link.hash === "#" + page) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
+  try {
+    const response = await fetch("content/" + page + ".json", { cache: "no-store" });
+    if (!response.ok) throw new Error("Content unavailable");
+    const data = await response.json();
+    if (id !== routeId) return;
+    main.replaceChildren();
+    document.title = page === "home" ? "Just Jay" : data.title + " | Just Jay";
+    if (page === "home") return renderHome(data);
+    main.append(el("h1", data.title || page));
+    if (page === "spaces" && data.intro) main.append(el("p", data.intro, "spaces-intro"));
+    if (page === "travel") renderTravel(data);
+    if (page === "music") renderMusic(data);
+    renderSections(data.sections);
+  } catch (_) {
+    if (id === routeId) main.replaceChildren(el("p", "Could not load this page. Please try again."));
+  }
+}
+
+function renderMusic(data) {
+  for (const {name,id} of data.playlists) {
+    if (!/^[A-Za-z0-9]{22}$/.test(id)) continue;
+    const section = el("section", "", "section playlist");
+    const player = document.createElement("iframe");
+    player.title = name + " on Spotify";
+    player.loading = main.querySelector("iframe") ? "lazy" : "eager";
+    player.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+    player.allowFullscreen = true;
+    player.src = "https://open.spotify.com/embed/playlist/" + id + "?utm_source=generator";
+    section.append(el("h2", name), player, safeLink("Open in Spotify ↗", "https://open.spotify.com/playlist/" + id));
+    main.append(section);
+  }
+}
+
+const scrollMenu = document.querySelector(".scroll-menu");
+const toggleMenu = scrollMenu.querySelector("button");
+const menu = scrollMenu.querySelector("nav");
+function setMenu(open) {
+  toggleMenu.setAttribute("aria-expanded", String(open));
+  menu.inert = !open;
+}
+function closeMenu() { setMenu(false); }
+toggleMenu.onclick = () => setMenu(menu.inert);
+menu.addEventListener("click", e => {
+  if (e.target.closest("a")) {
+    closeMenu();
+    main.focus({preventScroll: true});
+  }
+});
+document.addEventListener("pointerdown", e => { if (!scrollMenu.contains(e.target)) closeMenu(); });
+scrollMenu.addEventListener("focusout", e => { if (e.relatedTarget && !scrollMenu.contains(e.relatedTarget)) closeMenu(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !menu.inert) { closeMenu(); toggleMenu.focus(); }
+});
+
+let lastPage = -1;
+function renderHome(data) {
+  main.innerHTML = `
+    <section class="notebook" aria-label="Notebook" tabindex="-1">
+      <div class="volume">
+        <div class="paper preview" inert></div>
+        <div class="lid">
+          <button class="cover" aria-label="Open notebook">
+            <span class="foil">Just Jay</span>
+            <img src="images/sunrise.svg" alt="">
+            <span class="strap"></span>
+          </button>
+          <div class="paper contents" inert><h2>Contents</h2></div>
+        </div>
+      </div>
+      <div class="book-controls"></div>
+    </section>`;
+  main.prepend(el("h1", "Just Jay", "sr-only"));
+  const book = main.querySelector(".notebook");
+  const cover = book.querySelector(".cover");
+  const contents = book.querySelector(".contents");
+  const preview = book.querySelector(".preview");
+  const controls = book.querySelector(".book-controls");
+  const sections = pages.slice(1);
+  const titles = sections.map(key => menu.querySelector('[href="#' + key + '"]').textContent);
+  const mobile = matchMedia("(max-width: 760px)");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  let position = -1;
+  let turn = null;
+  const cache = new Map();
+  function button(label, action, name) {
+    const b = el("button", label);
+    b.onclick = action;
+    if (name) b.setAttribute("aria-label", name);
+    return b;
+  }
+  contents.append(el("p", data.intro));
+  book.prepend(el("p", data.intro, "mobile-intro"));
+  titles.forEach((title, i) => {
+    const tab = button(title, () => show(i));
+    tab.append(el("span", "0" + (i + 1)));
+    contents.append(tab);
+  });
+  function renderPreview(i) {
+    const key = sections[i];
+    const link = el("a", "", "peek " + key + "-peek");
+    link.href = "#" + key;
+    link.setAttribute("aria-label", "Visit " + titles[i]);
+    link.append(el("span", "0" + (i+1) + " / 0" + sections.length, "folio"), el("h2", titles[i]));
+    const sample = el("div", "", "sample");
+    link.append(sample, el("span", "Visit page ↗", "visit"));
+    preview.replaceChildren(link);
+    function populate(d) {
+      if (!link.isConnected) return;
+      const entries = d.sections?.[0]?.entries;
+      const photo = (src, alt) => {
+        const img = new Image();
+        img.src = src;
+        img.alt = alt;
+        sample.append(img);
+      };
+      if (key === "spaces") {
+        const place = entries.find(x => x.name === "Alberto’s Lounge") || entries[0];
+        photo(place.image, place.alt);
+        sample.append(el("p", place.name + ", " + place.city.split(",")[0]));
+      } else if (key === "watches") {
+        photo(entries[0].image, entries[0].name);
+        sample.append(el("p", entries[0].note));
+      } else if (key === "travel") {
+        photo("images/world.svg?v=cambodia", "Map of places I’ve been");
+        sample.append(el("p", countUnique(d.destinations, "country") + " countries and territories"));
+      } else if (key === "music") {
+        for (const item of d.playlists) sample.append(el("p", item.name));
+      } else {
+        sample.append(el("blockquote", "“" + entries[0].quote + "”"), el("p", entries[0].title));
+      }
+    }
+    if (cache.has(key)) populate(cache.get(key));
+    else fetch("content/" + key + ".json").then(r => r.json()).then(d => {
+      cache.set(key, d);
+      populate(d);
+    }).catch(() => { sample.textContent = titles[i]; });
+  }
+  function show(i, restore = false) {
+    if (i === position && !restore) return;
+    const wasOpen = position >= 0;
+    const open = i >= 0;
+    const forward = i > position || (i === 0 && position === sections.length - 1);
+    turn?.onremove?.();
+    turn?.remove();
+    if (wasOpen && open && !reduced.matches) {
+      const leaf = el("div", "", "leaf");
+      const face = preview.cloneNode(true);
+      face.className = "paper leaf-face";
+      leaf.append(face);
+      leaf.inert = true;
+      if (!mobile.matches) leaf.append(el("div", "", "paper leaf-back"));
+      preview.after(leaf);
+      turn = leaf;
+      const angle = mobile.matches ? -94 : -176;
+      const animation = leaf.animate([
+        { transform: "rotateY(0deg)", opacity:1 },
+        { transform: "rotateY(-85deg)", opacity:1, offset:.52 },
+        { transform: "rotateY(" + angle + "deg)", opacity:0 }
+      ], {duration:520, easing:"ease-in-out", direction:forward ? "normal" : "reverse"});
+      if (!forward) {
+        const previous = preview.cloneNode(true);
+        previous.className = "paper previous";
+        previous.inert = true;
+        preview.after(previous);
+        leaf.firstChild.replaceChildren();
+        leaf.onremove = () => previous.remove();
+      }
+      animation.onfinish = () => { leaf.onremove?.(); leaf.remove(); };
+    }
+    position = lastPage = i;
+    book.classList.toggle("opened", open);
+    cover.inert = open;
+    contents.inert = !open || mobile.matches;
+    preview.inert = !open;
+    controls.replaceChildren();
+    if (!open) {
+      controls.append(button("Open notebook  →", () => show(0)));
+      if (wasOpen) cover.focus({preventScroll:true});
+      return;
+    }
+    renderPreview(i);
+    if (!forward && wasOpen && turn && turn.isConnected) turn.firstChild.replaceChildren(preview.firstChild.cloneNode(true));
+    contents.querySelectorAll("button").forEach((b,n) => b.setAttribute("aria-pressed", String(n === i)));
+    controls.append(button("←", () => show(i-1), i ? "Previous page" : "Back to cover"),
+      button("Close notebook", () => show(-1)),
+      button("→", () => show((i+1)%sections.length), "Next page"));
+    if (!restore) preview.firstChild.focus({preventScroll:true});
+  }
+  const sync = () => { contents.inert = position < 0 || mobile.matches; };
+  new ResizeObserver(sync).observe(book);
+  book.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") show((position+1)%sections.length);
+    else if (e.key === "ArrowLeft" && position >= 0) show(position-1);
+    else if (e.key === "Escape") show(-1);
+  });
+  let start;
+  book.ontouchstart = e => { start = e.touches[0]; };
+  book.ontouchend = e => {
+    if (!start) return;
+    const dx = e.changedTouches[0].clientX - start.clientX;
+    const dy = e.changedTouches[0].clientY - start.clientY;
+    if (Math.abs(dx) > Math.max(45, Math.abs(dy)*1.5)) {
+      if (e.cancelable) e.preventDefault();
+      show(dx < 0 ? (position+1)%sections.length : Math.max(-1, position-1));
+    }
+  };
+  cover.onclick = () => show(0);
+  show(lastPage, true);
+}
 window.addEventListener("hashchange", route);
 route();

@@ -9,16 +9,17 @@ A lightweight, file-driven personal notebook. The site loads page content from J
 - [Watches](pages/watches.md)
 - [Travel](pages/travel.md)
 - [Ideas](pages/ideas.md)
+- [Music](pages/music.md)
 
 The site reads JSON from `content/`. Update the corresponding Markdown copy in `pages/` when the published content changes. Keep local editorial notes in `context/`.
 
 ## Editing content
 
-Use `spaces.json` for the gallery, `watches.json` for the collection and wishlist, and `ideas.json` for the Quotes, Career and Concepts sections. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
+Use `spaces.json` for the gallery, `watches.json` for the collection and Watches on my mind, and `ideas.json` for the Quotes and Concepts sections. Use `music.json` for Spotify playlist names and IDs. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
 
 ## Preview
 
-From this folder run `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/. Stop the server with Ctrl-C. Opening index.html directly may not load JSON. The Travel page uses a local SVG map projected with D3 Equal Earth from [Natural Earth boundaries](https://github.com/topojson/world-atlas). US state outlines come from [US Atlas](https://github.com/topojson/us-atlas). Keep its shading in sync with the visited states and countries in `content/travel.json`.
+From this folder run `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/. Stop the server with Ctrl-C. Opening index.html directly may not load JSON. The interactive Travel globe in `globe.js` uses an equirectangular texture from `images/atlas.png`. Its fallback and notebook preview use a local SVG map projected with D3 Equal Earth from [Natural Earth boundaries](https://github.com/topojson/world-atlas). US state outlines come from [US Atlas](https://github.com/topojson/us-atlas). Keep both maps’ shading in sync with the visited states and countries in `content/travel.json`.
 
 ## Publishing
 
