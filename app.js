@@ -264,7 +264,7 @@ function renderHome(data) {
     link.setAttribute("aria-label", "Visit " + titles[i]);
     link.append(el("h2", titles[i]));
     const sample = el("div", "", "sample");
-    link.append(sample, el("span", "Visit page ↗", "visit"));
+    link.append(sample);
     preview.replaceChildren(link);
     function populate(d) {
       if (!link.isConnected) return;

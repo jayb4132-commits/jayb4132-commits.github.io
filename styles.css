@@ -209,13 +209,13 @@ main.home { max-width:none; padding:0; overflow:clip; }
 .contents h2 { margin-bottom:10cqw; }
 .contents button { display:flex; justify-content:space-between; align-items:center; width:100%; padding:4cqw 0; font-size:4.6cqw; border-bottom:1px solid #b79b6f77; }
 .contents button span { font:600 3.6cqw var(--display); letter-spacing:.1em; }
-.contents button:is(:hover,[aria-pressed=true]),.visit { color:var(--accent); }
+.contents button:is(:hover,[aria-pressed=true]) { color:var(--accent); }
 .peek { display:flex; height:100%; flex-direction:column; gap:4cqw; color:inherit; text-decoration:none; }
 .sample { flex:1; min-height:0; display:flex; flex-direction:column; justify-content:center; gap:4cqw; }
 .sample img { max-height:55cqw; width:100%; object-fit:contain; mix-blend-mode:multiply; }
-.sample p,.visit { font-size:4.2cqw; margin:0; line-height:1.5; }
+.sample p { font-size:4.2cqw; margin:0; line-height:1.5; }
 .sample blockquote { margin:0; font-size:5cqw; line-height:1.42; }
-.visit { text-decoration:underline; text-underline-offset:4px; }
+.peek::after { content:""; position:absolute; inset:0; }
 .leaf { position:absolute; inset:0; z-index:5; pointer-events:none; }
 .leaf-face,.leaf-back { backface-visibility:hidden; }
 .leaf-back { transform:rotateY(180deg); }
