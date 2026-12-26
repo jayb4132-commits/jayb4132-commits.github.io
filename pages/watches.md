@@ -19,7 +19,7 @@
 
 - [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I love tool watches that are equally sporty and elegant, and this one just does it for me. The Oyster bracelet and the blue on the bezel are captivating.
 - [Jaeger-LeCoultre Polaris Geographic](https://www.jaeger-lecoultre.com/us-en/watches/polaris/polaris-geographic-stainless-steel-q9078640) - I love how you can cycle through 24 cities with the turn of a crown and watch the second time zone adjust accordingly. The layered lacquer dial is executed perfectly. This watch somehow does a lot without being overdone. This watch makes me want to go on an adventure. [Compare the blue dial](https://professionalwatches.com/introducing-the-polaris-geographic-wt/)
-- [Zenith El Primero Chronograph](https://www.zenith-watches.com/en_us/products/chronomaster-original) - A legendary movement and my favorite chronograph. Stunning in person. I can’t decide between black, white, or even the silver dial on older models. [Compare the silver dial](https://www.chrono24.com/zenith/-zenith-032150400--36000vph---961717--id48509453.htm)
+- [Zenith Chronomaster Original](https://www.zenith-watches.com/en_us/product/chronomaster-original-03-3200-3600-69-c902) - A legendary movement and my favorite chronograph. Stunning in person. I can’t decide between black, white, or even the silver dial on older models. [Compare the silver dial](https://www.chrono24.com/zenith/-zenith-032150400--36000vph---961717--id48509453.htm)
 
 ## Photo sources
 
@@ -29,4 +29,4 @@
 - [Casio F-91W](https://watchesandcrystals.com/collections/in-stock/products/casio-watch-classic-digital-black-f-91w-1dg)
 - [Rolex GMT-Master II “Batman”](https://www.mayors.com/Rolex/GMT%2BMaster-II-M126710BLNR%2B0003/p/17305137)
 - [Jaeger-LeCoultre Polaris Geographic](https://www.cjcharles.com/products/polaris-geographic-q9078640)
-- [Zenith El Primero Chronograph](https://www.watchesofswitzerland.com/en-int/products/zenith-chronomaster-03-3200-3600-22-m3200-17640967)
+- [Zenith Chronomaster Original](https://www.watchesofswitzerland.com/products/zenith-chronomaster-03-3200-3600-69-c902-17640799)
