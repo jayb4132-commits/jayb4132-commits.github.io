@@ -261,6 +261,13 @@
       "lng": 4
     },
     {
+      "name": "Cambodia",
+      "country": "Cambodia",
+      "continent": "Asia",
+      "lat": 12.57,
+      "lng": 104.99
+    },
+    {
       "name": "Canada",
       "country": "Canada",
       "continent": "North America",

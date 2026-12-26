@@ -7,6 +7,7 @@
 
 ## Asia
 
+- Cambodia
 - Hong Kong
 - India
 - Thailand

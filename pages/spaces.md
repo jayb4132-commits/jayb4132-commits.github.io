@@ -1,6 +1,6 @@
 # Spaces and Places
 
-Places that hold a special place in my heart
+that hold a special place in my heart
 
 ## Houston
 
