@@ -13,7 +13,7 @@
   I’ve put a lot of miles on this one. It’s the perfect travel watch. The metal bracelet adds a touch of elegance.
 - [Casio F-91W](https://www.casio.com/us/watches/casio/product.F-91W-1/)
 
-  I wore this a lot when I was younger. It’s the most functional watch I own and keeps better time than anything else on this page. I think it’s underrated for how smart and sporty it looks.
+  I wore this a lot when I was younger. It’s the most functional watch I own. I think it’s underrated for how smart and sporty it looks.
 
 ## Watches on my wishlist
 
