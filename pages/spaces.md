@@ -16,6 +16,7 @@ that hold a special place in my heart
 ## Austin
 
 - [Matt’s El Rancho](https://mattselrancho.com/) · [Foodways Texas](https://www.foodwaystexas.org/oral-history-1/matts-el-rancho) · [Photo](../images/spaces/matts-el-rancho-dinner.jpg) · [Credit](https://www.foodwaystexas.org/oral-history-1/matts-el-rancho)
+- [Cosmic Coffee + Beer Garden](https://cosmichospitalitygroup.com/south-austin/) · [The Infatuation](https://www.theinfatuation.com/austin/reviews/cosmic-coffee-beer-garden) · [Photo](../images/spaces/cosmic-coffee-austin.jpg) · [Credit](https://cosmichospitalitygroup.com/wp-content/uploads/2026/04/2601-CosmicPickle-19-600x600.jpg)
 
 ## Cambridge, MA
 

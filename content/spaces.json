@@ -103,6 +103,17 @@
           "articleUrl": "https://www.foodwaystexas.org/oral-history-1/matts-el-rancho"
         },
         {
+          "city": "Austin",
+          "name": "Cosmic Coffee + Beer Garden",
+          "image": "images/spaces/cosmic-coffee-austin.jpg",
+          "alt": "Guests sitting beside a sunny window under hanging plants and string lights at Cosmic Coffee on Pickle Road.",
+          "url": "https://cosmichospitalitygroup.com/south-austin/",
+          "publication": "The Infatuation",
+          "articleUrl": "https://www.theinfatuation.com/austin/reviews/cosmic-coffee-beer-garden",
+          "photoSource": "https://cosmichospitalitygroup.com/wp-content/uploads/2026/04/2601-CosmicPickle-19-600x600.jpg",
+          "credit": "Cosmic Hospitality Group"
+        },
+        {
           "city": "Cambridge, MA",
           "name": "Grafton Street Pub & Grill",
           "image": "images/spaces/grafton-street-evening.jpg",
