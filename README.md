@@ -19,7 +19,7 @@ Use `spaces.json` for the gallery, `watches.json` for the collection and On my m
 
 ## Preview
 
-From this folder run `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/. Stop the server with Ctrl-C. Opening index.html directly may not load JSON. The interactive Travel globe in `globe.js` uses an equirectangular texture from `images/atlas.png`. Zooming loads the visible parts of a 14,400 × 7,200 world map from `images/atlas/`. The fallback uses a local SVG map projected with D3 Equal Earth from [Natural Earth boundaries](https://github.com/topojson/world-atlas). US state outlines come from [US Atlas](https://github.com/topojson/us-atlas). Keep both maps’ shading in sync with the visited states and countries in `content/travel.json`.
+From this folder run `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/. Stop the server with Ctrl-C. Opening index.html directly may not load JSON. The interactive Travel globe in `globe.js` uses an equirectangular texture from `images/atlas.png`. Zooming loads the visible parts of a 14,400 × 7,200 world map from `images/atlas/`. The fallback uses a local SVG map projected with D3 Equal Earth from [Natural Earth boundaries](https://github.com/topojson/world-atlas). US state outlines come from [US Atlas](https://github.com/topojson/us-atlas). Hover names come from images/regions.json and images/regions-detail.json. Each row stores green spans as start column, exclusive end column and name index. Regenerate these alongside the corresponding globe textures when changing destinations. Keep both maps’ shading in sync with the visited states and countries in `content/travel.json`.
 
 ## Publishing
 

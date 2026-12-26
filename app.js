@@ -274,14 +274,14 @@ function renderHome(data) {
           <div class="paper contents" inert><h2></h2></div>
         </div>
       </div>
-      <div class="book-controls"></div>
+
     </section>`;
   main.prepend(el("h1", "Just Jay", "sr-only"));
   const book = main.querySelector(".notebook");
   const cover = book.querySelector(".cover");
   const contents = book.querySelector(".contents");
   const preview = book.querySelector(".preview");
-  const controls = book.querySelector(".book-controls");
+  preview.tabIndex = -1;
   const sections = pages.slice(1);
   const titles = sections.map(key => menu.querySelector('[href="#' + key + '"]').textContent);
   const mobile = matchMedia("(max-width: 760px)");
@@ -305,18 +305,14 @@ function renderHome(data) {
   function renderPreview(i) {
     const key = sections[i];
     const sheet = el("div", "", "peek " + key + "-peek");
-    const heading = el("h2");
-    const link = el("a", titles[i], "chapter-link");
-    link.href = "#" + key;
-    heading.append(link);
+    const heading = el("h2", titles[i]);
     const index = el("div", "", "chapter-index");
     sheet.append(heading, index);
     preview.replaceChildren(sheet);
     function populate(d) {
       if (!sheet.isConnected) return;
       for (const title of chapterHeadings[key](d)) {
-        const item = el("a", title);
-        item.href = "#" + key + "/" + headingKey(title);
+        const item = el("div", title);
         index.append(item);
       }
     }
@@ -363,7 +359,7 @@ function renderHome(data) {
     cover.inert = open;
     contents.inert = !open || mobile.matches;
     preview.inert = !open;
-    controls.replaceChildren();
+
     if (!open) {
       if (wasOpen) cover.focus({preventScroll:true});
       return;
@@ -371,16 +367,22 @@ function renderHome(data) {
     renderPreview(i);
     if (!forward && wasOpen && turn && turn.isConnected) turn.firstChild.replaceChildren(preview.firstChild.cloneNode(true));
     contents.querySelectorAll("button").forEach((b,n) => b.setAttribute("aria-pressed", String(n === i)));
-    controls.append(button("←", () => show(i-1), i ? "Previous page" : "Back to cover"),
-      button("Close notebook", () => show(-1)),
-      button("→", () => show((i+1)%sections.length), "Next page"));
-    if (!restore) preview.querySelector(".chapter-link").focus({preventScroll:true});
+    if (!restore) preview.focus({preventScroll:true});
   }
+  function flip(step) {
+    show((position + step + sections.length) % sections.length);
+  }
+  preview.onclick = e => {
+    const rect = preview.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width;
+    if (x < .18) flip(-1);
+    else if (x > .82) flip(1);
+  };
   const sync = () => { contents.inert = position < 0 || mobile.matches; };
   new ResizeObserver(sync).observe(book);
   book.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight") show((position+1)%sections.length);
-    else if (e.key === "ArrowLeft" && position >= 0) show(position-1);
+    if (e.key === "ArrowRight") flip(1);
+    else if (e.key === "ArrowLeft" && position >= 0) flip(-1);
     else if (e.key === "Escape") show(-1);
   });
   let start;
@@ -391,7 +393,7 @@ function renderHome(data) {
     const dy = e.changedTouches[0].clientY - start.clientY;
     if (Math.abs(dx) > Math.max(45, Math.abs(dy)*1.5)) {
       if (e.cancelable) e.preventDefault();
-      show(dx < 0 ? (position+1)%sections.length : Math.max(-1, position-1));
+      flip(dx < 0 ? 1 : -1);
     }
   };
   cover.onclick = () => show(0);

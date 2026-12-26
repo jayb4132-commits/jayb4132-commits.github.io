@@ -16,7 +16,48 @@ function travelGlobe(fallback) {
     canvas.setAttribute("role","group");
     canvas.setAttribute("aria-label","Globe of visited places. Use arrows to rotate, plus and minus to zoom, Home for the original view.");
     const sphere = el("div", "", "sphere");
-    sphere.append(canvas);
+    const label = el("span", "", "globe-label");
+    label.hidden = true;
+    sphere.append(canvas, label);
+    let hover, detailed = false, movingNow = false;
+    const regions = {};
+    function loadRegions(key) {
+      if (regions[key]) return;
+      regions[key] = fetch("images/" + key + ".json")
+        .then(response => response.json())
+        .then(map => { regions[key] = map; showPlace(); })
+        .catch(() => { delete regions[key]; });
+    }
+    function showPlace() {
+      label.hidden = true;
+      if (!hover || movingNow || pointers.size || !panel.isConnected) return;
+      const rect = canvas.getBoundingClientRect();
+      const left = hover.clientX - rect.left, top = hover.clientY - rect.top;
+      const n = canvas.width;
+      // Sample the same pixel center and inverse projection as draw().
+      const x = ((2*Math.floor(left*n/rect.width)+1)/n-1)/zoom;
+      const y = (1-(2*Math.floor(top*n/rect.height)+1)/n)/zoom;
+      if (x*x+y*y > 1/(zoom*zoom)) return;
+      const z = Math.sqrt(1-x*x-y*y);
+      const cos = Math.cos(lat*rad), sin = Math.sin(lat*rad);
+      const u = (w*(.5+(lon%360)/360)+w*Math.atan2(x,z*cos-y*sin)/(2*Math.PI)+w)%w;
+      const v = Math.min(h-.001,h*(.5-Math.asin(Math.max(-1,Math.min(1,y*cos+z*sin)))/Math.PI));
+      const fine = detailed && tiles.has(Math.floor(v*4/tileSize)*12+Math.floor(u*4/tileSize));
+      const map = regions[fine ? "regions-detail" : "regions"];
+      if (!map?.rows) return;
+      const scale = fine ? 4 : 1;
+      const row = map.rows[Math.floor(v*scale)];
+      // Each green run is [first column, exclusive end, place ID].
+      for (let i=0; i<row.length && row[i]<=u*scale; i+=3) {
+        if (u*scale >= row[i+1]) continue;
+        label.textContent = map.names[row[i+2]];
+        label.hidden = false;
+        label.style.left = Math.max(label.offsetWidth/2, Math.min(rect.width-label.offsetWidth/2, left)) + "px";
+        label.style.top = top + "px";
+        break;
+      }
+    }
+    canvas.onpointerleave = () => { hover = null; label.hidden = true; };
     const controls = el("div", "", "globe-controls");
     let lon = -74, lat = 40, zoom = 1, frame, speed = 0;
     const pointers = new Map();
@@ -56,8 +97,13 @@ function travelGlobe(fallback) {
         if (tile) output[i] = tile[point%area];
       }
       ctx.putImageData(data,0,0);
+      detailed = true;
+      showPlace();
     }
     function draw(moving = false) {
+      movingNow = moving;
+      detailed = false;
+      label.hidden = true;
       const token = ++generation;
       const n = moving ? 540 : 1024;
       const indices = !moving && zoom > 1.1 ? new Uint32Array(n*n) : null;
@@ -86,7 +132,11 @@ function travelGlobe(fallback) {
         }
       }
       ctx.putImageData(data,0,0);
-      if (indices) refine(keys, indices, output, data, token);
+      showPlace();
+      if (indices) {
+        loadRegions("regions-detail");
+        refine(keys, indices, output, data, token);
+      }
       else if (!moving) tiles.clear();
       controls.querySelector('[aria-label="Zoom out"]').disabled = zoom === 1;
       controls.querySelector('[aria-label="Zoom in"]').disabled = zoom === maxZoom;
@@ -118,13 +168,18 @@ function travelGlobe(fallback) {
     canvas.onpointerdown = e => {
       if (e.button !== 0 || pointers.size >= 2) return;
       cancelAnimationFrame(frame);
+      label.hidden = true;
+      hover = null;
       canvas.setPointerCapture(e.pointerId);
       pointers.set(e.pointerId,e);
       speed = 0;
     };
     canvas.onpointermove = e => {
       const drag = pointers.get(e.pointerId);
-      if (!drag) return;
+      if (!drag) {
+        if (e.pointerType !== "touch") { hover = e; showPlace(); }
+        return;
+      }
       const scale = 145/(canvas.clientWidth*zoom);
       const before = pointers.size === 2 ? pinch() : null;
       pointers.set(e.pointerId,e);
@@ -187,6 +242,7 @@ function travelGlobe(fallback) {
     }
     draw();
     panel.replaceChildren(sphere,controls);
+    loadRegions("regions");
   };
   atlas.src = "images/atlas.png";
   return panel;
