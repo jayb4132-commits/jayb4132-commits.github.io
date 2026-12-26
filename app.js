@@ -1,4 +1,4 @@
-const pages = ["home", "ideas", "spaces", "music", "travel", "watches"];
+const pages = ["home", "ideas", "spaces", "music", "travel", "timepieces"];
 const main = document.getElementById("content");
 let routeId = 0;
 function el(tag, text = "", className = "") { const node = document.createElement(tag); if (text) node.textContent = text; if (className) node.className = className; return node; }
@@ -171,11 +171,18 @@ const chapterHeadings = {
   spaces: d => [...new Set(d.sections.flatMap(section => section.entries.map(entry => entry.city)))],
   music: d => d.playlists.map(playlist => playlist.name),
   travel: d => [...new Set(d.destinations.map(entry => entry.continent))].sort(),
-  watches: d => d.sections.map(section => section.title)
+  timepieces: d => d.sections.map(section => section.title)
 };
 
+function contentPath(page) {
+  return "content/" + (page === "timepieces" ? "watches" : page) + ".json";
+}
+
 async function route() {
-  const [key, target] = location.hash.slice(1).toLowerCase().split("/");
+  const [path, section] = location.hash.slice(1).toLowerCase().split("/");
+  const key = path === "watches" ? "timepieces" : path;
+  const target = section === "watches-i-own" ? "on-my-wrist" :
+    section === "watches-on-my-mind" ? "on-my-mind" : section;
   if (key === "content" && main.querySelector("h1")) return;
   const page = key === "philosophy" ? "ideas" : pages.includes(key) ? key : "home";
   const id = ++routeId;
@@ -189,7 +196,7 @@ async function route() {
     else link.removeAttribute("aria-current");
   }
   try {
-    const response = await fetch("content/" + page + ".json", { cache: "no-store" });
+    const response = await fetch(contentPath(page), { cache: "no-store" });
     if (!response.ok) throw new Error("Content unavailable");
     const data = await response.json();
     if (id !== routeId) return;
@@ -314,7 +321,7 @@ function renderHome(data) {
       }
     }
     if (cache.has(key)) populate(cache.get(key));
-    else fetch("content/" + key + ".json").then(r => r.json()).then(d => {
+    else fetch(contentPath(key), {cache:"no-store"}).then(r => r.json()).then(d => {
       cache.set(key, d);
       populate(d);
     }).catch(() => { index.textContent = "Could not load sections."; });

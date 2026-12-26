@@ -1,6 +1,6 @@
-# Watches
+# Timepieces
 
-## Watches I own
+## On my wrist
 
 - [Omega Seamaster Diver 300M](https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21090422001001)
 
@@ -15,7 +15,7 @@
 
   I grew up wearing this Casio. It’s still the most practical watch I own.
 
-## Watches on my mind
+## On my mind
 
 - [Rolex GMT-Master II “Batman”](https://www.rolex.com/watches/gmt-master-ii/m126710blnr-0003) - I like tool watches that are both sporty and elegant. The polished links on the Oyster bracelet and the blue bezel pull me in.
 - [Rolex GMT-Master II “Pepsi”](https://shop.getbezel.com/watches/rolex/gmt-master-ii-%22pepsi%22-oyster/ref-126710blro-0002/id-88) - Grail watch, iconic and fun

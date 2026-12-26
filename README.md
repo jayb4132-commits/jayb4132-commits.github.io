@@ -9,13 +9,13 @@ A lightweight, file-driven personal notebook. The site loads page content from J
 - [Spaces and Places](pages/spaces.md)
 - [Music](pages/music.md)
 - [Travel](pages/travel.md)
-- [Watches](pages/watches.md)
+- [Timepieces](pages/watches.md)
 
 The site reads JSON from `content/`. Update the corresponding Markdown copy in `pages/` when the published content changes. Keep local editorial notes in `context/`.
 
 ## Editing content
 
-Use `spaces.json` for the gallery, `watches.json` for the collection and Watches on my mind, and `ideas.json` for the Quotes and Concepts sections. Use `music.json` for Spotify playlist names and IDs. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
+Use `spaces.json` for the gallery, `watches.json` for the collection and On my mind, and `ideas.json` for the Quotes and Concepts sections. Use `music.json` for Spotify playlist names and IDs. The gallery groups places by city and uses the image, alt text, credit and photo source for each entry.
 
 ## Preview
 

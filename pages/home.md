@@ -6,4 +6,4 @@
 - Spaces and Places
 - Music
 - Travel
-- Watches
+- Timepieces
