@@ -217,6 +217,16 @@
           "articleUrl": "https://www.broadsheet.com.au/sydney/restaurants/alberto",
           "panorama": true,
           "fullFrame": true
+        },
+        {
+          "city": "Kauaʻi, Hawaii",
+          "name": "1 Hotel Hanalei Bay",
+          "image": "images/spaces/1-hotel-hanalei-bay.png",
+          "alt": "A guest sits beneath a terrace umbrella overlooking Hanalei Bay and the mountains beyond.",
+          "url": "https://www.1hotels.com/hanalei-bay",
+          "publication": "Condé Nast Traveler",
+          "articleUrl": "https://www.cntraveler.com/hotels/kauaui/1-hotel-hanalei-bay",
+          "fullFrame": true
         }
       ],
       "layout": "places"

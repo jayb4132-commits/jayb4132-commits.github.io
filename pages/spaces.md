@@ -47,3 +47,7 @@ that hold a special place in my heart
 ## Sydney, Australia
 
 - [Alberto’s Lounge](https://swillhouse.com/venues/albertos-lounge/) · [Broadsheet](https://www.broadsheet.com.au/sydney/restaurants/alberto) · [Photo](../images/spaces/albertos-lounge-dinner.jpg) · [Credit](https://younggunofwine.com/venue/albertos-lounge/)
+
+## Kauaʻi, Hawaii
+
+- [1 Hotel Hanalei Bay](https://www.1hotels.com/hanalei-bay) · [Condé Nast Traveler](https://www.cntraveler.com/hotels/kauaui/1-hotel-hanalei-bay) · [Photo](../images/spaces/1-hotel-hanalei-bay.png)
