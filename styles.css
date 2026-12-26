@@ -4,20 +4,32 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "Josefin Sans";
-  src: url("fonts/josefin-sans.woff2") format("woff2");
+  font-family: Jost;
+  src: url("fonts/jost-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Jost;
+  src: url("fonts/jost-600.woff2") format("woff2");
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
-  font-family: Lora;
-  src: url("fonts/lora.woff2") format("woff2");
+  font-family: Newsreader;
+  src: url("fonts/newsreader-400.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
+@font-face {
+  font-family: Newsreader;
+  src: url("fonts/newsreader-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
 :root {
-  --font: Lora, Georgia, serif;
-  --display: "Josefin Sans", system-ui, sans-serif;
+  --font: Newsreader, Georgia, serif;
+  --display: Jost, system-ui, sans-serif;
   color-scheme: light;
   --paper: #fff9eb;
   --ink: #3c2c22;
@@ -64,7 +76,7 @@ p { margin: 0 0 1.2em; }
 .continent p { margin: 0; color: var(--muted); }
 .continent details { margin-top: 8px; color: var(--accent); }
 @media (max-width: 640px) { .continent { grid-template-columns: 1fr; gap: 4px; } }
-summary { cursor: pointer; }
+summary { font-family:var(--display); cursor: pointer; }
 details ul { margin: 12px 0; padding: 0; list-style: none; columns: 185px 3; font-size: 16px; }
 details li { break-inside: avoid; }
 .travel-world { display: block; width: 100%; height: auto; margin: 0 0 20px; border-radius: 6px; }
@@ -144,7 +156,7 @@ details li { break-inside: avoid; }
 .photo-caption { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 8px; line-height: 1.35; }
 .photo-caption .place-name { color: var(--ink); text-decoration-color: #b79a7b; text-decoration-thickness: 1px; }
 .photo-caption .place-name:hover { color: var(--accent); text-decoration-color: currentColor; }
-.photo-caption a:not(.place-name) { font: 12px/1.4 var(--font); color: var(--muted); text-align: right; }
+.photo-caption a:not(.place-name) { font: 12px/1.4 var(--display); color: var(--muted); text-align: right; }
 .photo-preview { background: var(--paper); padding: 12px; border: 0; max-width: 94vw; color: var(--ink); }
 .photo-preview::backdrop { background: rgba(12,14,16,.86); }
 .photo-preview img { display: block; max-width: 88vw; max-height: 73vh; margin: auto; }
@@ -188,7 +200,7 @@ details li { break-inside: avoid; }
 #menu::before,#menu::after { position:absolute; content:""; left:-8px; right:-8px; height:10px; border-radius:4px; background:linear-gradient(#b07941,#ffe1ac 33%,#bb8352 76%,#7d4425); border-inline:6px solid #724024; }
 #menu::before { top:-3px; } #menu::after { bottom:-4px; }
 #menu[inert] { transform:scaleY(.03); opacity:0; pointer-events:none; }
-#menu a { display:block; padding:10px 0; color:var(--ink); font:16px/1.5 var(--font); }
+#menu a { display:block; padding:10px 0; color:var(--ink); font:16px/1.5 var(--display); }
 #menu a+a { border-top:1px solid #986a3a33; }
 #menu a:hover,#menu a[aria-current=page] { color:var(--accent); }
 
@@ -214,7 +226,7 @@ main.home { max-width:none; padding:0; overflow:clip; }
 .contents { transform:rotateY(180deg); background:linear-gradient(270deg,#89633947,transparent 11%),var(--grain),#fff7e3; border-radius:10px 0 0 10px; box-shadow:-5px 0 #214839,0 6px #dac9a7,0 10px #214839,-10px 22px 36px -12px #432a1460; }
 .contents h2,.peek h2 { font-size:8.2cqw; margin:0; }
 .contents h2 { margin-bottom:10cqw; }
-.contents button { display:flex; justify-content:space-between; align-items:center; width:100%; padding:4cqw 0; font-size:4.6cqw; border-bottom:1px solid #b79b6f77; }
+.contents button { font-family:var(--display); display:flex; justify-content:space-between; align-items:center; width:100%; padding:4cqw 0; font-size:4.6cqw; border-bottom:1px solid #b79b6f77; }
 .contents button span { font:600 3.6cqw var(--display); letter-spacing:.1em; }
 .contents button:is(:hover,[aria-pressed=true]) { color:var(--accent); }
 /* A printed menu inside the right-hand page. */
@@ -235,7 +247,7 @@ main.home { max-width:none; padding:0; overflow:clip; }
 .peek::after { top:calc(100% - 1.5cqw); }
 .peek h2 { color:inherit; line-height:1.15; font-size:8cqw; }
 .peek h2::after { content:""; display:block; width:22cqw; margin:4cqw auto; border-top:3px double var(--rule); }
-.chapter-index { display:grid; gap:3.5cqw; font:5cqw/1.3 var(--font); }
+.chapter-index { display:grid; gap:3.5cqw; font:5cqw/1.3 var(--display); }
 .spaces-peek h2 { font-size:7.3cqw; }
 .spaces-peek .chapter-index { font-size:4.45cqw; gap:2.25cqw; }
 main :is(h2,h3)[tabindex] { scroll-margin-top:32px; }
@@ -273,7 +285,7 @@ main :is(h2,h3)[tabindex] { scroll-margin-top:32px; }
 .sphere { position:relative; margin:0 auto 25px; width:min(92%,440px,55svh); aspect-ratio:1; border-radius:50%; box-shadow:0 0 0 2px #765432,0 0 0 6px #e1bc77,0 0 0 7px #765432,0 19px 26px -11px #4f301457; }
 .sphere canvas { width:100%; height:100%; display:block; border-radius:50%; touch-action:none; cursor:grab; }
 .sphere canvas:active { cursor:grabbing; }
-.globe-label { position:absolute; z-index:1; pointer-events:none; transform:translate(-50%,calc(-100% - 14px)); padding:8px 12px 6px; border-radius:5px; background:#173f36; color:#fff5db; box-shadow:0 2px 8px #30190936; white-space:nowrap; font:600 16px/1.25 "Josefin Sans",sans-serif; }
+.globe-label { position:absolute; z-index:1; pointer-events:none; transform:translate(-50%,calc(-100% - 14px)); padding:8px 12px 6px; border-radius:5px; background:#173f36; color:#fff5db; box-shadow:0 2px 8px #30190936; white-space:nowrap; font:600 16px/1.25 var(--display); }
 .sphere::after { content:""; position:absolute; inset:0; pointer-events:none; border-radius:50%; background:radial-gradient(circle at 35% 29%,#fff9dc28,transparent 39%,#271a0612 57%,#15170694 82%),var(--grain); box-shadow:inset 0 0 17px #51351355; }
 .globe-controls { display:flex; justify-content:center; gap:16px; color:var(--accent); }
 .globe-controls button { min-width:44px; min-height:44px; font-size:24px; }
